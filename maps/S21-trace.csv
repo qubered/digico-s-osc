@@ -1,0 +1,445 @@
+line,sender,path,arguments_as_transcribed,classification
+1,iPad,/Snapshots/Current_Snapshot/?,,session
+2,iPad,/Console/Name/?,,session
+4,S21,/Snapshots/Current_Snapshot,0,session
+5,S21,/Console/Name,S21 [serial omitted],session
+7,iPad,/Console/Name/?,,session
+8,iPad,/Console/Session/Filename/?,,session
+9,iPad,/Snapshots/Surface_Snapshot/?,,session
+10,iPad,/Console/Channels/?,,session
+11,iPad,/Console/Aux_Outputs/modes/?,,session
+13,S21,/Snapshots/Surface_Snapshot,0,session
+15,iPad,/Console/Aux_Outputs/types/?,,session
+16,iPad,/Console/Input_Channels/modes/?,,session
+17,iPad,/Console/Session/Filename/?,,session
+18,iPad,/Console/Group_Outputs/modes/?,,session
+19,iPad,/Console/Multis/?,,session
+21,S21,/Console/Control_Groups,10,session
+22,S21,/Meters/values,0 127 1 127 2 127 3 127 4 127 5 127 6 127 7 127 8 127 9 127,meter
+23,S21,/Console/Input_Channels,48,session
+24,S21,/Console/Session/Filename,,session
+25,S21,/Console/Graphic_EQ,16,session
+26,S21,/Console/Matrix_Outputs,8,session
+27,S21,/Console/Group_Outputs,17,session
+28,S21,/Console/Group_Outputs/modes,1 1 1 1 2 2 2 2 1 1 1 1 2 2 2 2 2,session
+29,S21,/Console/Matrix_Inputs,10,session
+30,S21,/Console/Input_Channels/modes,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,session
+31,S21,/Console/Aux_Outputs/modes,1 1 1 1 2 2 2 2 1 1 1 1 2 2 2 2 2,session
+32,S21,/Console/Aux_Outputs/types,1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0,session
+33,S21,/Console/Multis,0,session
+34,S21,/Console/Talkback_Outputs,0,session
+35,S21,/Console/Aux_Outputs,17,session
+36,S21,/Console/Name,S21 [serial omitted],session
+38,iPad,/Layout/Layout/Banks/?,,session
+40,S21,/Layout/Layout/Banks,Left 1 L 0 0 Input_Channels 1 Input_Channels 2 Input_Channels 3 Input_Channels 4 Input_Channels 5 Input_Channels 6 Input_Channels 7 Input_Channels 8 Input_Channels 9 Input_Channels 10,session
+41,S21,/Layout/Layout/Banks,Right 1 R 0 0 Input_Channels 11 Input_Channels 12 Input_Channels 13 Input_Channels 14 Input_Channels 15 Input_Channels 16 Input_Channels 17 Input_Channels 18 Input_Channels 19 Input_Channels 20,session
+42,S21,/Layout/Layout/Banks,Left 2 L 0 1 Input_Channels 21 Input_Channels 22 Input_Channels 23 Input_Channels 24 Input_Channels 25 Input_Channels 26 Input_Channels 27 Input_Channels 28 Input_Channels 29 Input_Channels 30,session
+43,S21,/Layout/Layout/Banks,Right 2 R 0 1 Input_Channels 31 Input_Channels 32 Input_Channels 33 Input_Channels 34 Input_Channels 35 Input_Channels 36 Input_Channels 37 Input_Channels 38 Input_Channels 39 Input_Channels 40,session
+44,S21,/Layout/Layout/Banks,Left 3 L 0 2 Input_Channels 41 Input_Channels 42 Input_Channels 43 Input_Channels 44 Input_Channels 45 Input_Channels 46 Input_Channels 47 Input_Channels 48 0 0,session
+45,S21,/Layout/Layout/Banks,Right 3 R 0 2 Aux_Outputs 1 Aux_Outputs 2 Aux_Outputs 3 Aux_Outputs 4 Aux_Outputs 5 Aux_Outputs 6 Aux_Outputs 7 Aux_Outputs 8 0 0,session
+46,S21,/Layout/Layout/Banks,Left 4 L 0 3 Group_Outputs 9 Group_Outputs 10 Group_Outputs 11 Group_Outputs 12 Group_Outputs 13 Group_Outputs 14 Group_Outputs 15 Group_Outputs 16 0 Group_Outputs 17,session
+47,S21,/Layout/Layout/Banks,Right 4 R 0 3 Matrix_Outputs 1 Matrix_Outputs 2 Matrix_Outputs 3 Matrix_Outputs 4 Matrix_Outputs 5 Matrix_Outputs 6 Matrix_Outputs 7 Matrix_Outputs 8 Solo_Outputs 1 Solo_Outputs 2,session
+48,S21,/Layout/Layout/Banks,Left 5 L 0 4 Control_Groups 0 Control_Groups 1 Control_Groups 2 Control_Groups 3 Control_Groups 4 Control_Groups 5 Control_Groups 6 Control_Groups 7 Control_Groups 8 Control_Groups 9,session
+49,S21,/Layout/Layout/Banks,Right 5 R 0 4 0 0 0 0 0 0 0 0 0,session
+51,iPad,/Meters/clear,,meter
+53,iPad,/Input_Channels/1/fader/?,,query
+54,iPad,/Input_Channels/2/fader/?,,query
+55,iPad,/Input_Channels/3/fader/?,,query
+56,iPad,/Input_Channels/4/fader/?,,query
+57,iPad,/Input_Channels/5/fader/?,,query
+58,iPad,/Input_Channels/6/fader/?,,query
+59,iPad,/Input_Channels/7/fader/?,,query
+60,iPad,/Input_Channels/8/fader/?,,query
+61,iPad,/Input_Channels/9/fader/?,,query
+62,iPad,/Input_Channels/10/fader/?,,query
+63,iPad,/Input_Channels/11/fader/?,,query
+64,iPad,/Input_Channels/12/fader/?,,query
+65,iPad,/Input_Channels/13/fader/?,,query
+66,iPad,/Input_Channels/14/fader/?,,query
+67,iPad,/Input_Channels/15/fader/?,,query
+68,iPad,/Input_Channels/16/fader/?,,query
+69,iPad,/Input_Channels/17/fader/?,,query
+70,iPad,/Input_Channels/18/fader/?,,query
+71,iPad,/Input_Channels/19/fader/?,,query
+72,iPad,/Input_Channels/20/fader/?,,query
+73,iPad,/Input_Channels/21/fader/?,,query
+74,iPad,/Input_Channels/22/fader/?,,query
+75,iPad,/Input_Channels/23/fader/?,,query
+76,iPad,/Input_Channels/24/fader/?,,query
+77,iPad,/Input_Channels/25/fader/?,,query
+78,iPad,/Input_Channels/26/fader/?,,query
+79,iPad,/Input_Channels/27/fader/?,,query
+80,iPad,/Input_Channels/28/fader/?,,query
+81,iPad,/Input_Channels/29/fader/?,,query
+82,iPad,/Input_Channels/30/fader/?,,query
+83,iPad,/Input_Channels/31/fader/?,,query
+84,iPad,/Input_Channels/32/fader/?,,query
+85,iPad,/Input_Channels/33/fader/?,,query
+86,iPad,/Input_Channels/34/fader/?,,query
+87,iPad,/Input_Channels/35/fader/?,,query
+88,iPad,/Input_Channels/36/fader/?,,query
+89,iPad,/Input_Channels/37/fader/?,,query
+90,iPad,/Input_Channels/38/fader/?,,query
+91,iPad,/Input_Channels/39/fader/?,,query
+92,iPad,/Input_Channels/40/fader/?,,query
+93,iPad,/Input_Channels/41/fader/?,,query
+94,iPad,/Input_Channels/42/fader/?,,query
+95,iPad,/Input_Channels/43/fader/?,,query
+96,iPad,/Input_Channels/44/fader/?,,query
+97,iPad,/Input_Channels/45/fader/?,,query
+98,iPad,/Input_Channels/46/fader/?,,query
+99,iPad,/Input_Channels/47/fader/?,,query
+100,iPad,/Input_Channels/48/fader/?,,query
+101,iPad,/Aux_Outputs/1/fader/?,,query
+102,iPad,/Aux_Outputs/2/fader/?,,query
+103,iPad,/Aux_Outputs/3/fader/?,,query
+104,iPad,/Aux_Outputs/4/fader/?,,query
+105,iPad,/Aux_Outputs/5/fader/?,,query
+106,iPad,/Aux_Outputs/6/fader/?,,query
+107,iPad,/Aux_Outputs/7/fader/?,,query
+108,iPad,/Aux_Outputs/8/fader/?,,query
+109,iPad,/Group_Outputs/9/fader/?,,query
+110,iPad,/Group_Outputs/10/fader/?,,query
+111,iPad,/Group_Outputs/11/fader/?,,query
+112,iPad,/Group_Outputs/12/fader/?,,query
+113,iPad,/Group_Outputs/13/fader/?,,query
+114,iPad,/Group_Outputs/14/fader/?,,query
+115,iPad,/Group_Outputs/15/fader/?,,query
+116,iPad,/Group_Outputs/16/fader/?,,query
+117,iPad,/Group_Outputs/17/fader/?,,query
+118,iPad,/Matrix_Outputs/1/fader/?,,query
+119,iPad,/Matrix_Outputs/2/fader/?,,query
+120,iPad,/Matrix_Outputs/3/fader/?,,query
+121,iPad,/Matrix_Outputs/4/fader/?,,query
+122,iPad,/Matrix_Outputs/5/fader/?,,query
+123,iPad,/Matrix_Outputs/6/fader/?,,query
+124,iPad,/Matrix_Outputs/7/fader/?,,query
+125,iPad,/Matrix_Outputs/8/fader/?,,query
+126,iPad,/Control_Groups/0/fader/?,,query
+127,iPad,/Control_Groups/1/fader/?,,query
+128,iPad,/Control_Groups/2/fader/?,,query
+129,iPad,/Control_Groups/3/fader/?,,query
+130,iPad,/Control_Groups/4/fader/?,,query
+131,iPad,/Control_Groups/5/fader/?,,query
+132,iPad,/Control_Groups/6/fader/?,,query
+133,iPad,/Control_Groups/8/fader/?,,query
+134,iPad,/Control_Groups/7/fader/?,,query
+135,iPad,/Control_Groups/9/fader/?,,query
+137,S21,/Input_Channels/10/fader,-150,feedback
+138,S21,/Input_Channels/8/fader,-150,feedback
+139,S21,/Input_Channels/23/fader,-150,feedback
+140,S21,/Input_Channels/15/fader,-150,feedback
+141,S21,/Input_Channels/4/fader,-150,feedback
+142,S21,/Input_Channels/11/fader,-150,feedback
+143,S21,/Input_Channels/9/fader,-150,feedback
+144,S21,/Input_Channels/24/fader,-150,feedback
+145,S21,/Input_Channels/16/fader,-150,feedback
+146,S21,/Input_Channels/5/fader,-150,feedback
+147,S21,/Input_Channels/20/fader,-150,feedback
+148,S21,/Input_Channels/25/fader,-150,feedback
+149,S21,/Input_Channels/17/fader,-150,feedback
+150,S21,/Input_Channels/1/fader,-150,feedback
+151,S21,/Input_Channels/6/fader,-150,feedback
+152,S21,/Input_Channels/21/fader,-150,feedback
+153,S21,/Input_Channels/13/fader,-150,feedback
+154,S21,/Input_Channels/26/fader,-150,feedback
+155,S21,/Input_Channels/18/fader,-150,feedback
+156,S21,/Input_Channels/2/fader,-150,feedback
+157,S21,/Input_Channels/7/fader,-150,feedback
+158,S21,/Input_Channels/22/fader,-150,feedback
+159,S21,/Input_Channels/14/fader,-150,feedback
+160,S21,/Input_Channels/19/fader,-150,feedback
+161,S21,/Input_Channels/3/fader,-150,feedback
+162,S21,/Aux_Outputs/4/fader,-150,feedback
+163,S21,/Input_Channels/10/fader,-150,feedback
+164,S21,/Matrix_Outputs/2/fader,-150,feedback
+165,S21,/Input_Channels/8/fader,-150,feedback
+166,S21,/Input_Channels/31/fader,-150,feedback
+167,S21,/Input_Channels/23/fader,-150,feedback
+168,S21,/Input_Channels/15/fader,-150,feedback
+169,S21,/Matrix_Outputs/7/fader,-150,feedback
+170,S21,/Input_Channels/44/fader,-150,feedback
+171,S21,/Input_Channels/36/fader,-150,feedback
+172,S21,/Control_Groups/0/fader,-150,feedback
+173,S21,/Input_Channels/28/fader,-150,feedback
+174,S21,/Control_Groups/5/fader,-150,feedback
+175,S21,/Group_Outputs/14/fader,-150,feedback
+176,S21,/Input_Channels/4/fader,-150,feedback
+177,S21,/Aux_Outputs/5/fader,-150,feedback
+178,S21,/Input_Channels/11/fader,-150,feedback
+179,S21,/Matrix_Outputs/3/fader,-150,feedback
+180,S21,/Input_Channels/40/fader,-150,feedback
+181,S21,/Input_Channels/9/fader,-150,feedback
+182,S21,/Input_Channels/32/fader,-150,feedback
+183,S21,/Input_Channels/24/fader,-150,feedback
+184,S21,/Input_Channels/16/fader,-150,feedback
+185,S21,/Matrix_Outputs/8/fader,-150,feedback
+186,S21,/Input_Channels/45/fader,-150,feedback
+187,S21,/Input_Channels/37/fader,-150,feedback
+188,S21,/Group_Outputs/9/fader,-150,feedback
+189,S21,/Control_Groups/1/fader,-150,feedback
+190,S21,/Input_Channels/29/fader,-150,feedback
+191,S21,/Control_Groups/6/fader,-150,feedback
+192,S21,/Group_Outputs/10/fader,-150,feedback
+193,S21,/Aux_Outputs/1/fader,-150,feedback
+194,S21,/Group_Outputs/15/fader,-150,feedback
+195,S21,/Input_Channels/5/fader,-150,feedback
+196,S21,/Aux_Outputs/6/fader,-150,feedback
+197,S21,/Input_Channels/20/fader,-150,feedback
+198,S21,/Input_Channels/12/fader,-150,feedback
+199,S21,/Matrix_Outputs/4/fader,-150,feedback
+200,S21,/Input_Channels/41/fader,-150,feedback
+201,S21,/Input_Channels/33/fader,-150,feedback
+202,S21,/Input_Channels/25/fader,-150,feedback
+203,S21,/Input_Channels/17/fader,-150,feedback
+204,S21,/Input_Channels/46/fader,-150,feedback
+205,S21,/Input_Channels/38/fader,-150,feedback
+206,S21,/Control_Groups/2/fader,-150,feedback
+207,S21,/Control_Groups/7/fader,-150,feedback
+208,S21,/Group_Outputs/11/fader,-150,feedback
+209,S21,/Input_Channels/1/fader,-150,feedback
+210,S21,/Aux_Outputs/2/fader,-150,feedback
+211,S21,/Group_Outputs/16/fader,-150,feedback
+212,S21,/Input_Channels/6/fader,-150,feedback
+213,S21,/Aux_Outputs/7/fader,-150,feedback
+214,S21,/Input_Channels/21/fader,-150,feedback
+215,S21,/Input_Channels/13/fader,-150,feedback
+216,S21,/Matrix_Outputs/5/fader,-150,feedback
+217,S21,/Input_Channels/42/fader,-150,feedback
+218,S21,/Input_Channels/34/fader,-150,feedback
+219,S21,/Input_Channels/26/fader,-150,feedback
+220,S21,/Input_Channels/18/fader,-150,feedback
+221,S21,/Input_Channels/47/fader,-150,feedback
+222,S21,/Input_Channels/39/fader,-150,feedback
+223,S21,/Control_Groups/3/fader,-150,feedback
+224,S21,/Control_Groups/8/fader,-150,feedback
+225,S21,/Group_Outputs/12/fader,-150,feedback
+226,S21,/Input_Channels/2/fader,-150,feedback
+227,S21,/Aux_Outputs/3/fader,-150,feedback
+228,S21,/Group_Outputs/17/fader,-150,feedback
+229,S21,/Matrix_Outputs/1/fader,-150,feedback
+230,S21,/Input_Channels/7/fader,-150,feedback
+231,S21,/Aux_Outputs/8/fader,-150,feedback
+232,S21,/Input_Channels/30/fader,-150,feedback
+233,S21,/Input_Channels/22/fader,-150,feedback
+234,S21,/Input_Channels/14/fader,-150,feedback
+235,S21,/Matrix_Outputs/6/fader,-150,feedback
+236,S21,/Input_Channels/43/fader,-150,feedback
+237,S21,/Input_Channels/35/fader,-150,feedback
+238,S21,/Input_Channels/27/fader,-150,feedback
+239,S21,/Input_Channels/19/fader,-150,feedback
+240,S21,/Input_Channels/48/fader,-150,feedback
+241,S21,/Control_Groups/4/fader,-150,feedback
+242,S21,/Control_Groups/9/fader,-150,feedback
+243,S21,/Group_Outputs/13/fader,-150,feedback
+244,S21,/Input_Channels/3/fader,-150,feedback
+246,iPad,/Input_Channels/1/Channel_Input/name/?,,query
+247,iPad,/Input_Channels/2/Channel_Input/name/?,,query
+248,iPad,/Input_Channels/3/Channel_Input/name/?,,query
+249,iPad,/Input_Channels/4/Channel_Input/name/?,,query
+250,iPad,/Input_Channels/5/Channel_Input/name/?,,query
+251,iPad,/Input_Channels/6/Channel_Input/name/?,,query
+252,iPad,/Input_Channels/7/Channel_Input/name/?,,query
+253,iPad,/Input_Channels/8/Channel_Input/name/?,,query
+254,iPad,/Input_Channels/9/Channel_Input/name/?,,query
+255,iPad,/Input_Channels/10/Channel_Input/name/?,,query
+256,iPad,/Input_Channels/1/Channel_Input/main_alt_in/?,,query
+257,iPad,/Input_Channels/1/Panner/pan/?,,query
+258,iPad,/Input_Channels/1/mute/?,,query
+259,iPad,/Input_Channels/1/solo/?,,query
+260,iPad,/Input_Channels/1/fader/?,,query
+261,iPad,/Input_Channels/1/CGs_level/?,,query
+262,iPad,/Input_Channels/1/Channel_Input/stereo_mode/?,,query
+263,iPad,/Input_Channels/1/CGs_mute/?,,query
+264,iPad,/Input_Channels/2/Channel_Input/main_alt_in/?,,query
+265,iPad,/Input_Channels/2/Panner/pan/?,,query
+266,iPad,/Input_Channels/2/mute/?,,query
+267,iPad,/Input_Channels/2/solo/?,,query
+268,iPad,/Input_Channels/2/fader/?,,query
+269,iPad,/Input_Channels/2/Channel_Input/stereo_mode/?,,query
+270,iPad,/Input_Channels/2/CGs_level/?,,query
+271,iPad,/Input_Channels/2/CGs_mute/?,,query
+272,iPad,/Input_Channels/3/Channel_Input/main_alt_in/?,,query
+273,iPad,/Input_Channels/3/Panner/pan/?,,query
+274,iPad,/Input_Channels/3/mute/?,,query
+275,iPad,/Input_Channels/3/solo/?,,query
+276,iPad,/Input_Channels/3/Channel_Input/stereo_mode/?,,query
+277,iPad,/Input_Channels/3/fader/?,,query
+278,iPad,/Input_Channels/3/CGs_level/?,,query
+279,iPad,/Input_Channels/3/CGs_mute/?,,query
+280,iPad,/Input_Channels/4/Channel_Input/main_alt_in/?,,query
+281,iPad,/Input_Channels/4/Panner/pan/?,,query
+282,iPad,/Input_Channels/4/mute/?,,query
+283,iPad,/Input_Channels/4/solo/?,,query
+284,iPad,/Input_Channels/4/fader/?,,query
+285,iPad,/Input_Channels/4/Channel_Input/stereo_mode/?,,query
+286,iPad,/Input_Channels/4/CGs_level/?,,query
+287,iPad,/Input_Channels/4/CGs_mute/?,,query
+288,iPad,/Input_Channels/5/Channel_Input/main_alt_in/?,,query
+289,iPad,/Input_Channels/5/Panner/pan/?,,query
+290,iPad,/Input_Channels/5/mute/?,,query
+291,iPad,/Input_Channels/5/solo/?,,query
+292,iPad,/Input_Channels/5/fader/?,,query
+293,iPad,/Input_Channels/5/Channel_Input/stereo_mode/?,,query
+294,iPad,/Input_Channels/5/CGs_level/?,,query
+295,iPad,/Input_Channels/5/CGs_mute/?,,query
+296,iPad,/Input_Channels/6/Channel_Input/main_alt_in/?,,query
+297,iPad,/Input_Channels/6/Panner/pan/?,,query
+298,iPad,/Input_Channels/6/mute/?,,query
+299,iPad,/Input_Channels/6/Channel_Input/stereo_mode/?,,query
+300,iPad,/Input_Channels/6/solo/?,,query
+301,iPad,/Input_Channels/6/fader/?,,query
+302,iPad,/Input_Channels/6/CGs_level/?,,query
+303,iPad,/Input_Channels/6/CGs_mute/?,,query
+304,iPad,/Input_Channels/7/Channel_Input/main_alt_in/?,,query
+305,iPad,/Input_Channels/7/Panner/pan/?,,query
+306,iPad,/Input_Channels/7/mute/?,,query
+307,iPad,/Input_Channels/7/solo/?,,query
+308,iPad,/Input_Channels/7/fader/?,,query
+309,iPad,/Input_Channels/7/Channel_Input/stereo_mode/?,,query
+310,iPad,/Input_Channels/7/CGs_level/?,,query
+311,iPad,/Input_Channels/7/CGs_mute/?,,query
+312,iPad,/Input_Channels/8/Channel_Input/main_alt_in/?,,query
+313,iPad,/Input_Channels/8/Panner/pan/?,,query
+314,iPad,/Input_Channels/8/mute/?,,query
+315,iPad,/Input_Channels/8/solo/?,,query
+316,iPad,/Input_Channels/8/Channel_Input/stereo_mode/?,,query
+317,iPad,/Input_Channels/8/fader/?,,query
+318,iPad,/Input_Channels/8/CGs_level/?,,query
+319,iPad,/Input_Channels/8/CGs_mute/?,,query
+320,iPad,/Input_Channels/9/Channel_Input/main_alt_in/?,,query
+321,iPad,/Input_Channels/9/Panner/pan/?,,query
+322,iPad,/Input_Channels/9/mute/?,,query
+323,iPad,/Input_Channels/9/solo/?,,query
+324,iPad,/Input_Channels/9/fader/?,,query
+325,iPad,/Input_Channels/9/Channel_Input/stereo_mode/?,,query
+326,iPad,/Input_Channels/9/CGs_level/?,,query
+327,iPad,/Input_Channels/9/CGs_mute/?,,query
+328,iPad,/Input_Channels/10/Channel_Input/main_alt_in/?,,query
+329,iPad,/Input_Channels/10/Panner/pan/?,,query
+330,iPad,/Input_Channels/10/mute/?,,query
+331,iPad,/Input_Channels/10/solo/?,,query
+332,iPad,/Input_Channels/10/fader/?,,query
+333,iPad,/Input_Channels/10/Channel_Input/stereo_mode/?,,query
+334,iPad,/Input_Channels/10/CGs_level/?,,query
+335,iPad,/Input_Channels/10/CGs_mute/?,,query
+337,S21,/Input_Channels/6/Channel_Input/stereo_mode,1,feedback
+338,S21,/Input_Channels/3/Channel_Input/name,Input 3,feedback
+339,S21,/Input_Channels/5/Panner/pan,0.5,feedback
+340,S21,/Input_Channels/10/fader,-150,feedback
+341,S21,/Input_Channels/8/fader,-150,feedback
+342,S21,/Input_Channels/6/Panner/pan,0.5,feedback
+343,S21,/Input_Channels/7/CGs_level,0,feedback
+344,S21,/Input_Channels/7/Channel_Input/main/alt_in,0,spelling variant
+345,S21,/Input_Channels/7/Panner/pan,0.5,feedback
+346,S21,/Input_Channels/2/Channel_Input/name,Input 2,feedback
+347,S21,/Input_Channels/8/Panner/pan,0.5,feedback
+348,S21,/Input_Channels/2/Channel_Input/stereo_mode,1,feedback
+349,S21,/Input_Channels/10/Channel_Input/name,Input 10,feedback
+350,S21,/Input_Channels/9/Panner/pan,0.5,feedback
+351,S21,/Input_Channels/2/CGs_level,0,feedback
+352,S21,/Input_Channels/3/Channel_Input/main/alt_in,0,spelling variant
+353,S21,/Input_Channels/1/Channel_Input/name,Input 1,feedback
+354,S21,/Input_Channels/4/fader,-150,feedback
+355,S21,/Input_Channels/9/CGs_level,0,feedback
+356,S21,/Input_Channels/7/Channel_Input/stereo_mode,1,feedback
+357,S21,/Input_Channels/9/fader,-150,feedback
+358,S21,/Input_Channels/8/Channel_Input/main/alt_in,0,spelling variant
+359,S21,/Input_Channels/4/CGs_level,0,feedback
+360,S21,/Input_Channels/10/Channel_Input/main/alt_in,0,spelling variant
+361,S21,/Input_Channels/3/Channel_Input/stereo_mode,1,feedback
+362,S21,/Input_Channels/10/CGs_mute,0,feedback
+363,S21,/Input_Channels/4/Channel_Input/main/alt_in,0,spelling variant
+364,S21,/Input_Channels/5/fader,-150,feedback
+365,S21,/Input_Channels/9/Channel_Input/name,Input 9,feedback
+366,S21,/Input_Channels/8/Channel_Input/stereo_mode,1,feedback
+367,S21,/Input_Channels/6/CGs_level,0,feedback
+368,S21,/Input_Channels/1/mute,0,feedback
+369,S21,/Input_Channels/1/solo,0,feedback
+370,S21,/Input_Channels/2/mute,0,feedback
+371,S21,/Input_Channels/2/solo,0,feedback
+372,S21,/Input_Channels/3/mute,0,feedback
+373,S21,/Input_Channels/3/solo,0,feedback
+374,S21,/Input_Channels/10/Channel_Input/stereo_mode,1,feedback
+375,S21,/Input_Channels/4/mute,0,feedback
+376,S21,/Input_Channels/4/solo,0,feedback
+377,S21,/Input_Channels/9/CGs_mute,0,feedback
+378,S21,/Input_Channels/5/mute,0,feedback
+379,S21,/Input_Channels/5/solo,0,feedback
+380,S21,/Input_Channels/9/Channel_Input/main/alt_in,0,spelling variant
+381,S21,/Input_Channels/6/mute,0,feedback
+382,S21,/Input_Channels/6/solo,0,feedback
+383,S21,/Input_Channels/7/mute,0,feedback
+384,S21,/Input_Channels/7/solo,0,feedback
+385,S21,/Input_Channels/8/mute,0,feedback
+386,S21,/Input_Channels/8/solo,0,feedback
+387,S21,/Input_Channels/9/mute,0,feedback
+388,S21,/Input_Channels/9/solo,0,feedback
+389,S21,/Input_Channels/8/Channel_Input/name,Input 8,feedback
+390,S21,/Input_Channels/8/CGs_mute,0,feedback
+391,S21,/Input_Channels/4/Channel_Input/stereo_mode,1,feedback
+392,S21,/Input_Channels/1/CGs_level,0,feedback
+393,S21,/Input_Channels/10/mute,0,feedback
+394,S21,/Input_Channels/10/solo,0,feedback
+395,S21,/Input_Channels/7/CGs_mute,0,feedback
+396,S21,/Input_Channels/1/fader,-150,feedback
+397,S21,/Input_Channels/10/Panner/pan,0.5,feedback
+398,S21,/Input_Channels/5/Channel_Input/main/alt_in,0,spelling variant
+399,S21,/Input_Channels/6/fader,-150,feedback
+400,S21,/Input_Channels/6/CGs_mute,0,feedback
+401,S21,/Input_Channels/7/Channel_Input/name,Input 7,feedback
+402,S21,/Input_Channels/8/CGs_level,0,feedback
+403,S21,/Input_Channels/5/CGs_mute,0,feedback
+404,S21,/Input_Channels/9/Channel_Input/stereo_mode,1,feedback
+405,S21,/Input_Channels/1/Channel_Input/main/alt_in,0,spelling variant
+406,S21,/Input_Channels/4/CGs_mute,0,feedback
+407,S21,/Input_Channels/6/Channel_Input/name,Input 6,feedback
+408,S21,/Input_Channels/3/CGs_level,0,feedback
+409,S21,/Input_Channels/3/CGs_mute,0,feedback
+410,S21,/Input_Channels/10/CGs_level,0,feedback
+411,S21,/Input_Channels/5/Channel_Input/stereo_mode,1,feedback
+412,S21,/Input_Channels/2/fader,-150,feedback
+413,S21,/Input_Channels/2/CGs_mute,0,feedback
+414,S21,/Input_Channels/5/Channel_Input/name,Input 5,feedback
+415,S21,/Input_Channels/7/fader,-150,feedback
+416,S21,/Input_Channels/6/Channel_Input/main/alt_in,0,spelling variant
+417,S21,/Input_Channels/1/CGs_mute,0,feedback
+418,S21,/Input_Channels/1/Channel_Input/stereo_mode,1,feedback
+419,S21,/Input_Channels/5/CGs_level,0,feedback
+420,S21,/Input_Channels/1/Panner/pan,0.5,feedback
+421,S21,/Input_Channels/4/Channel_Input/name,Input 4,feedback
+422,S21,/Input_Channels/2/Panner/pan,0.5,feedback
+423,S21,/Input_Channels/2/Channel_Input/main/alt_in,0,spelling variant
+424,S21,/Input_Channels/3/Panner/pan,0.5,feedback
+425,S21,/Input_Channels/4/Panner/pan,0.5,feedback
+426,S21,/Input_Channels/3/fader,-150,feedback
+428,iPad,/Input_Channels/1/Channel_Input/post_meter,0 1,meter
+429,iPad,/Input_Channels/2/Channel_Input/post_meter,1 1,meter
+430,iPad,/Input_Channels/3/Channel_Input/post_meter,2 1,meter
+431,iPad,/Input_Channels/4/Channel_Input/post_meter,3 1,meter
+432,iPad,/Input_Channels/5/Channel_Input/post_meter,4 1,meter
+433,iPad,/Input_Channels/6/Channel_Input/post_meter,5 1,meter
+434,iPad,/Input_Channels/7/Channel_Input/post_meter,6 1,meter
+435,iPad,/Input_Channels/8/Channel_Input/post_meter,7 1,meter
+436,iPad,/Input_Channels/9/Channel_Input/post_meter,8 1,meter
+437,iPad,/Input_Channels/10/Channel_Input/post_meter,10 1,meter
+438,iPad,/Input_Channels/10/CGs_level/?,,query
+439,iPad,/Input_Channels/8/CGs_level/?,,query
+440,iPad,/Input_Channels/4/CGs_level/?,,query
+441,iPad,/Input_Channels/9/CGs_level/?,,query
+442,iPad,/Input_Channels/5/Cgs_level/?,,spelling variant
+443,iPad,/Input_Channels/1/CGs_level/?,,query
+444,iPad,/Input_Channels/6/CGs_level/?,,query
+445,iPad,/Input_Channels/2/CGs_level/?,,query
+446,iPad,/Input_Channels/7/CGs_level/?,,query
+447,iPad,/Input_Channels/3/CGs_level/?,,query
+449,S21,/Input_Channels/9/CGs_level,0,feedback
+450,S21,/Input_Channels/4/CGs_level,0,feedback
+451,S21,/Input_Channels/8/CGs_level,0,feedback
+452,S21,/Input_Channels/10/CGs_level,0,feedback
+453,S21,/Input_Channels/5/CGs_level,0,feedback
+454,S21,/Input_Channels/7/CGs_level,0,feedback
+455,S21,/Input_Channels/2/CGs_level,0,feedback
+456,S21,/Input_Channels/6/CGs_level,0,feedback
+457,S21,/Input_Channels/1/CGs_level,0,feedback
+458,S21,/Input_Channels/3/CGs_level,0,feedback

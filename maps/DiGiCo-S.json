@@ -1,0 +1,2515 @@
+{
+  "source": "https://github.com/WillieDaWonka/companion-module-digico-s/tree/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d",
+  "license": "MIT License\n\nCopyright (c) 2026 Ilumina\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "layouts": {
+    "expanded_60_24": {
+      "channels": [
+        {
+          "osc": 1,
+          "slug": "input_1",
+          "label": "Input 1"
+        },
+        {
+          "osc": 2,
+          "slug": "input_2",
+          "label": "Input 2"
+        },
+        {
+          "osc": 3,
+          "slug": "input_3",
+          "label": "Input 3"
+        },
+        {
+          "osc": 4,
+          "slug": "input_4",
+          "label": "Input 4"
+        },
+        {
+          "osc": 5,
+          "slug": "input_5",
+          "label": "Input 5"
+        },
+        {
+          "osc": 6,
+          "slug": "input_6",
+          "label": "Input 6"
+        },
+        {
+          "osc": 7,
+          "slug": "input_7",
+          "label": "Input 7"
+        },
+        {
+          "osc": 8,
+          "slug": "input_8",
+          "label": "Input 8"
+        },
+        {
+          "osc": 9,
+          "slug": "input_9",
+          "label": "Input 9"
+        },
+        {
+          "osc": 10,
+          "slug": "input_10",
+          "label": "Input 10"
+        },
+        {
+          "osc": 11,
+          "slug": "input_11",
+          "label": "Input 11"
+        },
+        {
+          "osc": 12,
+          "slug": "input_12",
+          "label": "Input 12"
+        },
+        {
+          "osc": 13,
+          "slug": "input_13",
+          "label": "Input 13"
+        },
+        {
+          "osc": 14,
+          "slug": "input_14",
+          "label": "Input 14"
+        },
+        {
+          "osc": 15,
+          "slug": "input_15",
+          "label": "Input 15"
+        },
+        {
+          "osc": 16,
+          "slug": "input_16",
+          "label": "Input 16"
+        },
+        {
+          "osc": 17,
+          "slug": "input_17",
+          "label": "Input 17"
+        },
+        {
+          "osc": 18,
+          "slug": "input_18",
+          "label": "Input 18"
+        },
+        {
+          "osc": 19,
+          "slug": "input_19",
+          "label": "Input 19"
+        },
+        {
+          "osc": 20,
+          "slug": "input_20",
+          "label": "Input 20"
+        },
+        {
+          "osc": 21,
+          "slug": "input_21",
+          "label": "Input 21"
+        },
+        {
+          "osc": 22,
+          "slug": "input_22",
+          "label": "Input 22"
+        },
+        {
+          "osc": 23,
+          "slug": "input_23",
+          "label": "Input 23"
+        },
+        {
+          "osc": 24,
+          "slug": "input_24",
+          "label": "Input 24"
+        },
+        {
+          "osc": 25,
+          "slug": "input_25",
+          "label": "Input 25"
+        },
+        {
+          "osc": 26,
+          "slug": "input_26",
+          "label": "Input 26"
+        },
+        {
+          "osc": 27,
+          "slug": "input_27",
+          "label": "Input 27"
+        },
+        {
+          "osc": 28,
+          "slug": "input_28",
+          "label": "Input 28"
+        },
+        {
+          "osc": 29,
+          "slug": "input_29",
+          "label": "Input 29"
+        },
+        {
+          "osc": 30,
+          "slug": "input_30",
+          "label": "Input 30"
+        },
+        {
+          "osc": 31,
+          "slug": "input_31",
+          "label": "Input 31"
+        },
+        {
+          "osc": 32,
+          "slug": "input_32",
+          "label": "Input 32"
+        },
+        {
+          "osc": 33,
+          "slug": "input_33",
+          "label": "Input 33"
+        },
+        {
+          "osc": 34,
+          "slug": "input_34",
+          "label": "Input 34"
+        },
+        {
+          "osc": 35,
+          "slug": "input_35",
+          "label": "Input 35"
+        },
+        {
+          "osc": 36,
+          "slug": "input_36",
+          "label": "Input 36"
+        },
+        {
+          "osc": 37,
+          "slug": "input_37",
+          "label": "Input 37"
+        },
+        {
+          "osc": 38,
+          "slug": "input_38",
+          "label": "Input 38"
+        },
+        {
+          "osc": 39,
+          "slug": "input_39",
+          "label": "Input 39"
+        },
+        {
+          "osc": 40,
+          "slug": "input_40",
+          "label": "Input 40"
+        },
+        {
+          "osc": 41,
+          "slug": "input_41",
+          "label": "Input 41"
+        },
+        {
+          "osc": 42,
+          "slug": "input_42",
+          "label": "Input 42"
+        },
+        {
+          "osc": 43,
+          "slug": "input_43",
+          "label": "Input 43"
+        },
+        {
+          "osc": 44,
+          "slug": "input_44",
+          "label": "Input 44"
+        },
+        {
+          "osc": 45,
+          "slug": "input_45",
+          "label": "Input 45"
+        },
+        {
+          "osc": 46,
+          "slug": "input_46",
+          "label": "Input 46"
+        },
+        {
+          "osc": 47,
+          "slug": "input_47",
+          "label": "Input 47"
+        },
+        {
+          "osc": 48,
+          "slug": "input_48",
+          "label": "Input 48"
+        },
+        {
+          "osc": 49,
+          "slug": "input_49",
+          "label": "Input 49"
+        },
+        {
+          "osc": 50,
+          "slug": "input_50",
+          "label": "Input 50"
+        },
+        {
+          "osc": 51,
+          "slug": "input_51",
+          "label": "Input 51"
+        },
+        {
+          "osc": 52,
+          "slug": "input_52",
+          "label": "Input 52"
+        },
+        {
+          "osc": 53,
+          "slug": "input_53",
+          "label": "Input 53"
+        },
+        {
+          "osc": 54,
+          "slug": "input_54",
+          "label": "Input 54"
+        },
+        {
+          "osc": 55,
+          "slug": "input_55",
+          "label": "Input 55"
+        },
+        {
+          "osc": 56,
+          "slug": "input_56",
+          "label": "Input 56"
+        },
+        {
+          "osc": 57,
+          "slug": "input_57",
+          "label": "Input 57"
+        },
+        {
+          "osc": 58,
+          "slug": "input_58",
+          "label": "Input 58"
+        },
+        {
+          "osc": 59,
+          "slug": "input_59",
+          "label": "Input 59"
+        },
+        {
+          "osc": 60,
+          "slug": "input_60",
+          "label": "Input 60"
+        },
+        {
+          "osc": 70,
+          "slug": "aux_1",
+          "label": "Aux 1 (OSC 70)"
+        },
+        {
+          "osc": 71,
+          "slug": "aux_2",
+          "label": "Aux 2 (OSC 71)"
+        },
+        {
+          "osc": 72,
+          "slug": "aux_3",
+          "label": "Aux 3 (OSC 72)"
+        },
+        {
+          "osc": 73,
+          "slug": "aux_4",
+          "label": "Aux 4 (OSC 73)"
+        },
+        {
+          "osc": 74,
+          "slug": "aux_5",
+          "label": "Aux 5 (OSC 74)"
+        },
+        {
+          "osc": 75,
+          "slug": "aux_6",
+          "label": "Aux 6 (OSC 75)"
+        },
+        {
+          "osc": 76,
+          "slug": "aux_7",
+          "label": "Aux 7 (OSC 76)"
+        },
+        {
+          "osc": 77,
+          "slug": "aux_8",
+          "label": "Aux 8 (OSC 77)"
+        },
+        {
+          "osc": 78,
+          "slug": "aux_9",
+          "label": "Aux 9 (OSC 78)"
+        },
+        {
+          "osc": 79,
+          "slug": "aux_10",
+          "label": "Aux 10 (OSC 79)"
+        },
+        {
+          "osc": 80,
+          "slug": "group_1",
+          "label": "Group 1 (OSC 80)"
+        },
+        {
+          "osc": 81,
+          "slug": "group_2",
+          "label": "Group 2 (OSC 81)"
+        },
+        {
+          "osc": 82,
+          "slug": "group_3",
+          "label": "Group 3 (OSC 82)"
+        },
+        {
+          "osc": 83,
+          "slug": "group_4",
+          "label": "Group 4 (OSC 83)"
+        },
+        {
+          "osc": 84,
+          "slug": "group_5",
+          "label": "Group 5 (OSC 84)"
+        },
+        {
+          "osc": 85,
+          "slug": "group_6",
+          "label": "Group 6 (OSC 85)"
+        },
+        {
+          "osc": 86,
+          "slug": "group_7",
+          "label": "Group 7 (OSC 86)"
+        },
+        {
+          "osc": 87,
+          "slug": "group_8",
+          "label": "Group 8 (OSC 87)"
+        },
+        {
+          "osc": 88,
+          "slug": "group_9",
+          "label": "Group 9 (OSC 88)"
+        },
+        {
+          "osc": 89,
+          "slug": "group_10",
+          "label": "Group 10 (OSC 89)"
+        },
+        {
+          "osc": 90,
+          "slug": "group_11",
+          "label": "Group 11 (OSC 90)"
+        },
+        {
+          "osc": 91,
+          "slug": "group_12",
+          "label": "Group 12 (OSC 91)"
+        },
+        {
+          "osc": 92,
+          "slug": "group_13",
+          "label": "Group 13 (OSC 92)"
+        },
+        {
+          "osc": 93,
+          "slug": "group_14",
+          "label": "Group 14 (OSC 93)"
+        },
+        {
+          "osc": 100,
+          "slug": "matrix_1",
+          "label": "Matrix 1 (OSC 100)"
+        },
+        {
+          "osc": 101,
+          "slug": "matrix_2",
+          "label": "Matrix 2 (OSC 101)"
+        },
+        {
+          "osc": 102,
+          "slug": "matrix_3",
+          "label": "Matrix 3 (OSC 102)"
+        },
+        {
+          "osc": 103,
+          "slug": "matrix_4",
+          "label": "Matrix 4 (OSC 103)"
+        },
+        {
+          "osc": 104,
+          "slug": "matrix_5",
+          "label": "Matrix 5 (OSC 104)"
+        },
+        {
+          "osc": 105,
+          "slug": "matrix_6",
+          "label": "Matrix 6 (OSC 105)"
+        },
+        {
+          "osc": 106,
+          "slug": "matrix_7",
+          "label": "Matrix 7 (OSC 106)"
+        },
+        {
+          "osc": 107,
+          "slug": "matrix_8",
+          "label": "Matrix 8 (OSC 107)"
+        },
+        {
+          "osc": 110,
+          "slug": "cg_1",
+          "label": "Control Group 1 (OSC 110)"
+        },
+        {
+          "osc": 111,
+          "slug": "cg_2",
+          "label": "Control Group 2 (OSC 111)"
+        },
+        {
+          "osc": 112,
+          "slug": "cg_3",
+          "label": "Control Group 3 (OSC 112)"
+        },
+        {
+          "osc": 113,
+          "slug": "cg_4",
+          "label": "Control Group 4 (OSC 113)"
+        },
+        {
+          "osc": 114,
+          "slug": "cg_5",
+          "label": "Control Group 5 (OSC 114)"
+        },
+        {
+          "osc": 115,
+          "slug": "cg_6",
+          "label": "Control Group 6 (OSC 115)"
+        },
+        {
+          "osc": 116,
+          "slug": "cg_7",
+          "label": "Control Group 7 (OSC 116)"
+        },
+        {
+          "osc": 117,
+          "slug": "cg_8",
+          "label": "Control Group 8 (OSC 117)"
+        },
+        {
+          "osc": 118,
+          "slug": "cg_9",
+          "label": "Control Group 9 (OSC 118)"
+        },
+        {
+          "osc": 119,
+          "slug": "cg_10",
+          "label": "Control Group 10 (OSC 119)"
+        },
+        {
+          "osc": 120,
+          "slug": "master",
+          "label": "Master Bus (OSC 120)"
+        }
+      ],
+      "sends": [
+        {
+          "id": 70,
+          "label": "Aux 1 (OSC 70)"
+        },
+        {
+          "id": 71,
+          "label": "Aux 2 (OSC 71)"
+        },
+        {
+          "id": 72,
+          "label": "Aux 3 (OSC 72)"
+        },
+        {
+          "id": 73,
+          "label": "Aux 4 (OSC 73)"
+        },
+        {
+          "id": 74,
+          "label": "Aux 5 (OSC 74)"
+        },
+        {
+          "id": 75,
+          "label": "Aux 6 (OSC 75)"
+        },
+        {
+          "id": 76,
+          "label": "Aux 7 (OSC 76)"
+        },
+        {
+          "id": 77,
+          "label": "Aux 8 (OSC 77)"
+        },
+        {
+          "id": 78,
+          "label": "Aux 9 (OSC 78)"
+        },
+        {
+          "id": 79,
+          "label": "Aux 10 (OSC 79)"
+        },
+        {
+          "id": 80,
+          "label": "Group 1 (OSC 80)"
+        },
+        {
+          "id": 81,
+          "label": "Group 2 (OSC 81)"
+        },
+        {
+          "id": 82,
+          "label": "Group 3 (OSC 82)"
+        },
+        {
+          "id": 83,
+          "label": "Group 4 (OSC 83)"
+        },
+        {
+          "id": 84,
+          "label": "Group 5 (OSC 84)"
+        },
+        {
+          "id": 85,
+          "label": "Group 6 (OSC 85)"
+        },
+        {
+          "id": 86,
+          "label": "Group 7 (OSC 86)"
+        },
+        {
+          "id": 87,
+          "label": "Group 8 (OSC 87)"
+        },
+        {
+          "id": 88,
+          "label": "Group 9 (OSC 88)"
+        },
+        {
+          "id": 89,
+          "label": "Group 10 (OSC 89)"
+        },
+        {
+          "id": 90,
+          "label": "Group 11 (OSC 90)"
+        },
+        {
+          "id": 91,
+          "label": "Group 12 (OSC 91)"
+        },
+        {
+          "id": 92,
+          "label": "Group 13 (OSC 92)"
+        },
+        {
+          "id": 93,
+          "label": "Group 14 (OSC 93)"
+        },
+        {
+          "id": 100,
+          "label": "Matrix 1 (OSC 100)"
+        },
+        {
+          "id": 101,
+          "label": "Matrix 2 (OSC 101)"
+        },
+        {
+          "id": 102,
+          "label": "Matrix 3 (OSC 102)"
+        },
+        {
+          "id": 103,
+          "label": "Matrix 4 (OSC 103)"
+        },
+        {
+          "id": 104,
+          "label": "Matrix 5 (OSC 104)"
+        },
+        {
+          "id": 105,
+          "label": "Matrix 6 (OSC 105)"
+        },
+        {
+          "id": 106,
+          "label": "Matrix 7 (OSC 106)"
+        },
+        {
+          "id": 107,
+          "label": "Matrix 8 (OSC 107)"
+        },
+        {
+          "id": 110,
+          "label": "Control Group 1 (OSC 110)"
+        },
+        {
+          "id": 111,
+          "label": "Control Group 2 (OSC 111)"
+        },
+        {
+          "id": 112,
+          "label": "Control Group 3 (OSC 112)"
+        },
+        {
+          "id": 113,
+          "label": "Control Group 4 (OSC 113)"
+        },
+        {
+          "id": 114,
+          "label": "Control Group 5 (OSC 114)"
+        },
+        {
+          "id": 115,
+          "label": "Control Group 6 (OSC 115)"
+        },
+        {
+          "id": 116,
+          "label": "Control Group 7 (OSC 116)"
+        },
+        {
+          "id": 117,
+          "label": "Control Group 8 (OSC 117)"
+        },
+        {
+          "id": 118,
+          "label": "Control Group 9 (OSC 118)"
+        },
+        {
+          "id": 119,
+          "label": "Control Group 10 (OSC 119)"
+        },
+        {
+          "id": 120,
+          "label": "Master Bus (OSC 120)"
+        }
+      ],
+      "count": 22667
+    },
+    "standard_48_16": {
+      "channels": [
+        {
+          "osc": 1,
+          "slug": "input_1",
+          "label": "Input 1"
+        },
+        {
+          "osc": 2,
+          "slug": "input_2",
+          "label": "Input 2"
+        },
+        {
+          "osc": 3,
+          "slug": "input_3",
+          "label": "Input 3"
+        },
+        {
+          "osc": 4,
+          "slug": "input_4",
+          "label": "Input 4"
+        },
+        {
+          "osc": 5,
+          "slug": "input_5",
+          "label": "Input 5"
+        },
+        {
+          "osc": 6,
+          "slug": "input_6",
+          "label": "Input 6"
+        },
+        {
+          "osc": 7,
+          "slug": "input_7",
+          "label": "Input 7"
+        },
+        {
+          "osc": 8,
+          "slug": "input_8",
+          "label": "Input 8"
+        },
+        {
+          "osc": 9,
+          "slug": "input_9",
+          "label": "Input 9"
+        },
+        {
+          "osc": 10,
+          "slug": "input_10",
+          "label": "Input 10"
+        },
+        {
+          "osc": 11,
+          "slug": "input_11",
+          "label": "Input 11"
+        },
+        {
+          "osc": 12,
+          "slug": "input_12",
+          "label": "Input 12"
+        },
+        {
+          "osc": 13,
+          "slug": "input_13",
+          "label": "Input 13"
+        },
+        {
+          "osc": 14,
+          "slug": "input_14",
+          "label": "Input 14"
+        },
+        {
+          "osc": 15,
+          "slug": "input_15",
+          "label": "Input 15"
+        },
+        {
+          "osc": 16,
+          "slug": "input_16",
+          "label": "Input 16"
+        },
+        {
+          "osc": 17,
+          "slug": "input_17",
+          "label": "Input 17"
+        },
+        {
+          "osc": 18,
+          "slug": "input_18",
+          "label": "Input 18"
+        },
+        {
+          "osc": 19,
+          "slug": "input_19",
+          "label": "Input 19"
+        },
+        {
+          "osc": 20,
+          "slug": "input_20",
+          "label": "Input 20"
+        },
+        {
+          "osc": 21,
+          "slug": "input_21",
+          "label": "Input 21"
+        },
+        {
+          "osc": 22,
+          "slug": "input_22",
+          "label": "Input 22"
+        },
+        {
+          "osc": 23,
+          "slug": "input_23",
+          "label": "Input 23"
+        },
+        {
+          "osc": 24,
+          "slug": "input_24",
+          "label": "Input 24"
+        },
+        {
+          "osc": 25,
+          "slug": "input_25",
+          "label": "Input 25"
+        },
+        {
+          "osc": 26,
+          "slug": "input_26",
+          "label": "Input 26"
+        },
+        {
+          "osc": 27,
+          "slug": "input_27",
+          "label": "Input 27"
+        },
+        {
+          "osc": 28,
+          "slug": "input_28",
+          "label": "Input 28"
+        },
+        {
+          "osc": 29,
+          "slug": "input_29",
+          "label": "Input 29"
+        },
+        {
+          "osc": 30,
+          "slug": "input_30",
+          "label": "Input 30"
+        },
+        {
+          "osc": 31,
+          "slug": "input_31",
+          "label": "Input 31"
+        },
+        {
+          "osc": 32,
+          "slug": "input_32",
+          "label": "Input 32"
+        },
+        {
+          "osc": 33,
+          "slug": "input_33",
+          "label": "Input 33"
+        },
+        {
+          "osc": 34,
+          "slug": "input_34",
+          "label": "Input 34"
+        },
+        {
+          "osc": 35,
+          "slug": "input_35",
+          "label": "Input 35"
+        },
+        {
+          "osc": 36,
+          "slug": "input_36",
+          "label": "Input 36"
+        },
+        {
+          "osc": 37,
+          "slug": "input_37",
+          "label": "Input 37"
+        },
+        {
+          "osc": 38,
+          "slug": "input_38",
+          "label": "Input 38"
+        },
+        {
+          "osc": 39,
+          "slug": "input_39",
+          "label": "Input 39"
+        },
+        {
+          "osc": 40,
+          "slug": "input_40",
+          "label": "Input 40"
+        },
+        {
+          "osc": 41,
+          "slug": "input_41",
+          "label": "Input 41"
+        },
+        {
+          "osc": 42,
+          "slug": "input_42",
+          "label": "Input 42"
+        },
+        {
+          "osc": 43,
+          "slug": "input_43",
+          "label": "Input 43"
+        },
+        {
+          "osc": 44,
+          "slug": "input_44",
+          "label": "Input 44"
+        },
+        {
+          "osc": 45,
+          "slug": "input_45",
+          "label": "Input 45"
+        },
+        {
+          "osc": 46,
+          "slug": "input_46",
+          "label": "Input 46"
+        },
+        {
+          "osc": 47,
+          "slug": "input_47",
+          "label": "Input 47"
+        },
+        {
+          "osc": 48,
+          "slug": "input_48",
+          "label": "Input 48"
+        },
+        {
+          "osc": 70,
+          "slug": "aux_1",
+          "label": "Aux 1 (OSC 70)"
+        },
+        {
+          "osc": 71,
+          "slug": "aux_2",
+          "label": "Aux 2 (OSC 71)"
+        },
+        {
+          "osc": 72,
+          "slug": "aux_3",
+          "label": "Aux 3 (OSC 72)"
+        },
+        {
+          "osc": 73,
+          "slug": "aux_4",
+          "label": "Aux 4 (OSC 73)"
+        },
+        {
+          "osc": 74,
+          "slug": "aux_5",
+          "label": "Aux 5 (OSC 74)"
+        },
+        {
+          "osc": 75,
+          "slug": "aux_6",
+          "label": "Aux 6 (OSC 75)"
+        },
+        {
+          "osc": 76,
+          "slug": "aux_7",
+          "label": "Aux 7 (OSC 76)"
+        },
+        {
+          "osc": 77,
+          "slug": "aux_8",
+          "label": "Aux 8 (OSC 77)"
+        },
+        {
+          "osc": 78,
+          "slug": "aux_9",
+          "label": "Aux 9 (OSC 78)"
+        },
+        {
+          "osc": 79,
+          "slug": "aux_10",
+          "label": "Aux 10 (OSC 79)"
+        },
+        {
+          "osc": 80,
+          "slug": "group_1",
+          "label": "Group 1 (OSC 80)"
+        },
+        {
+          "osc": 81,
+          "slug": "group_2",
+          "label": "Group 2 (OSC 81)"
+        },
+        {
+          "osc": 82,
+          "slug": "group_3",
+          "label": "Group 3 (OSC 82)"
+        },
+        {
+          "osc": 83,
+          "slug": "group_4",
+          "label": "Group 4 (OSC 83)"
+        },
+        {
+          "osc": 84,
+          "slug": "group_5",
+          "label": "Group 5 (OSC 84)"
+        },
+        {
+          "osc": 85,
+          "slug": "group_6",
+          "label": "Group 6 (OSC 85)"
+        },
+        {
+          "osc": 100,
+          "slug": "matrix_1",
+          "label": "Matrix 1 (OSC 100)"
+        },
+        {
+          "osc": 101,
+          "slug": "matrix_2",
+          "label": "Matrix 2 (OSC 101)"
+        },
+        {
+          "osc": 102,
+          "slug": "matrix_3",
+          "label": "Matrix 3 (OSC 102)"
+        },
+        {
+          "osc": 103,
+          "slug": "matrix_4",
+          "label": "Matrix 4 (OSC 103)"
+        },
+        {
+          "osc": 104,
+          "slug": "matrix_5",
+          "label": "Matrix 5 (OSC 104)"
+        },
+        {
+          "osc": 105,
+          "slug": "matrix_6",
+          "label": "Matrix 6 (OSC 105)"
+        },
+        {
+          "osc": 106,
+          "slug": "matrix_7",
+          "label": "Matrix 7 (OSC 106)"
+        },
+        {
+          "osc": 107,
+          "slug": "matrix_8",
+          "label": "Matrix 8 (OSC 107)"
+        },
+        {
+          "osc": 110,
+          "slug": "cg_1",
+          "label": "Control Group 1 (OSC 110)"
+        },
+        {
+          "osc": 111,
+          "slug": "cg_2",
+          "label": "Control Group 2 (OSC 111)"
+        },
+        {
+          "osc": 112,
+          "slug": "cg_3",
+          "label": "Control Group 3 (OSC 112)"
+        },
+        {
+          "osc": 113,
+          "slug": "cg_4",
+          "label": "Control Group 4 (OSC 113)"
+        },
+        {
+          "osc": 114,
+          "slug": "cg_5",
+          "label": "Control Group 5 (OSC 114)"
+        },
+        {
+          "osc": 115,
+          "slug": "cg_6",
+          "label": "Control Group 6 (OSC 115)"
+        },
+        {
+          "osc": 116,
+          "slug": "cg_7",
+          "label": "Control Group 7 (OSC 116)"
+        },
+        {
+          "osc": 117,
+          "slug": "cg_8",
+          "label": "Control Group 8 (OSC 117)"
+        },
+        {
+          "osc": 118,
+          "slug": "cg_9",
+          "label": "Control Group 9 (OSC 118)"
+        },
+        {
+          "osc": 119,
+          "slug": "cg_10",
+          "label": "Control Group 10 (OSC 119)"
+        },
+        {
+          "osc": 120,
+          "slug": "master",
+          "label": "Master Bus (OSC 120)"
+        }
+      ],
+      "sends": [
+        {
+          "id": 70,
+          "label": "Aux 1 (OSC 70)"
+        },
+        {
+          "id": 71,
+          "label": "Aux 2 (OSC 71)"
+        },
+        {
+          "id": 72,
+          "label": "Aux 3 (OSC 72)"
+        },
+        {
+          "id": 73,
+          "label": "Aux 4 (OSC 73)"
+        },
+        {
+          "id": 74,
+          "label": "Aux 5 (OSC 74)"
+        },
+        {
+          "id": 75,
+          "label": "Aux 6 (OSC 75)"
+        },
+        {
+          "id": 76,
+          "label": "Aux 7 (OSC 76)"
+        },
+        {
+          "id": 77,
+          "label": "Aux 8 (OSC 77)"
+        },
+        {
+          "id": 78,
+          "label": "Aux 9 (OSC 78)"
+        },
+        {
+          "id": 79,
+          "label": "Aux 10 (OSC 79)"
+        },
+        {
+          "id": 80,
+          "label": "Group 1 (OSC 80)"
+        },
+        {
+          "id": 81,
+          "label": "Group 2 (OSC 81)"
+        },
+        {
+          "id": 82,
+          "label": "Group 3 (OSC 82)"
+        },
+        {
+          "id": 83,
+          "label": "Group 4 (OSC 83)"
+        },
+        {
+          "id": 84,
+          "label": "Group 5 (OSC 84)"
+        },
+        {
+          "id": 85,
+          "label": "Group 6 (OSC 85)"
+        },
+        {
+          "id": 100,
+          "label": "Matrix 1 (OSC 100)"
+        },
+        {
+          "id": 101,
+          "label": "Matrix 2 (OSC 101)"
+        },
+        {
+          "id": 102,
+          "label": "Matrix 3 (OSC 102)"
+        },
+        {
+          "id": 103,
+          "label": "Matrix 4 (OSC 103)"
+        },
+        {
+          "id": 104,
+          "label": "Matrix 5 (OSC 104)"
+        },
+        {
+          "id": 105,
+          "label": "Matrix 6 (OSC 105)"
+        },
+        {
+          "id": 106,
+          "label": "Matrix 7 (OSC 106)"
+        },
+        {
+          "id": 107,
+          "label": "Matrix 8 (OSC 107)"
+        },
+        {
+          "id": 110,
+          "label": "Control Group 1 (OSC 110)"
+        },
+        {
+          "id": 111,
+          "label": "Control Group 2 (OSC 111)"
+        },
+        {
+          "id": 112,
+          "label": "Control Group 3 (OSC 112)"
+        },
+        {
+          "id": 113,
+          "label": "Control Group 4 (OSC 113)"
+        },
+        {
+          "id": 114,
+          "label": "Control Group 5 (OSC 114)"
+        },
+        {
+          "id": 115,
+          "label": "Control Group 6 (OSC 115)"
+        },
+        {
+          "id": 116,
+          "label": "Control Group 7 (OSC 116)"
+        },
+        {
+          "id": 117,
+          "label": "Control Group 8 (OSC 117)"
+        },
+        {
+          "id": 118,
+          "label": "Control Group 9 (OSC 118)"
+        },
+        {
+          "id": 119,
+          "label": "Control Group 10 (OSC 119)"
+        },
+        {
+          "id": 120,
+          "label": "Master Bus (OSC 120)"
+        }
+      ],
+      "count": 16275
+    }
+  },
+  "parameters": [
+    {
+      "id": "snapshot_fire",
+      "name": "Fire Snapshot",
+      "path": "/digico/snapshots/fire",
+      "scope": "global",
+      "kind": "int",
+      "min": 0,
+      "max": 1000,
+      "step": 1,
+      "category": "Snapshots",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 1000,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "Integer recalls a snapshot. The module also offers a no-argument query. Verify offline before use."
+    },
+    {
+      "id": "snapshot_next",
+      "name": "Next Snapshot",
+      "path": "/digico/snapshots/next",
+      "scope": "global",
+      "kind": "trigger",
+      "category": "Snapshots",
+      "access": "w",
+      "displayRange": {},
+      "query": false,
+      "tag": ",",
+      "note": ""
+    },
+    {
+      "id": "snapshot_previous",
+      "name": "Previous Snapshot",
+      "path": "/digico/snapshots/previous",
+      "scope": "global",
+      "kind": "trigger",
+      "category": "Snapshots",
+      "access": "w",
+      "displayRange": {},
+      "query": false,
+      "tag": ",",
+      "note": ""
+    },
+    {
+      "id": "input_trim",
+      "name": "Input Trim",
+      "path": "/channel/{channel}/input/trim",
+      "scope": "channel",
+      "kind": "float",
+      "min": -40,
+      "max": 40,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {
+        "min": -40,
+        "max": 40,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "input_delay_time",
+      "name": "Input Delay Time",
+      "path": "/channel/{channel}/input/delay/time",
+      "scope": "channel",
+      "kind": "float",
+      "min": 0,
+      "max": 0.682,
+      "step": 0.001,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 682,
+        "step": 1,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "input_delay_enabled",
+      "name": "Input Delay Enabled",
+      "path": "/channel/{channel}/input/delay/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "digitube_enabled",
+      "name": "DiGiTube Enabled",
+      "path": "/channel/{channel}/input/digitube/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "digitube_bias",
+      "name": "DiGiTube Bias",
+      "path": "/channel/{channel}/input/digitube/bias",
+      "scope": "channel",
+      "kind": "int",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "Code uses 0–100. HELP says 0–10. Actual limits unknown."
+    },
+    {
+      "id": "digitube_drive",
+      "name": "DiGiTube Drive",
+      "path": "/channel/{channel}/input/digitube/drive",
+      "scope": "channel",
+      "kind": "float",
+      "min": 0.5,
+      "max": 50,
+      "step": 0.5,
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {
+        "min": 0.5,
+        "max": 50,
+        "step": 0.5
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "input_width",
+      "name": "Input Width",
+      "path": "/channel/{channel}/input/width",
+      "scope": "channel",
+      "kind": "float",
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {
+        "min": -1,
+        "max": 1,
+        "step": 0.01
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "input_balance",
+      "name": "Input Balance",
+      "path": "/channel/{channel}/input/balance",
+      "scope": "channel",
+      "kind": "float",
+      "min": -1,
+      "max": 2,
+      "step": 0.01,
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {
+        "min": -1,
+        "max": 2,
+        "step": 0.01
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "input_polarity",
+      "name": "Input Polarity",
+      "path": "/channel/{channel}/input/polarity",
+      "scope": "channel",
+      "kind": "int",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "category": "Channel Input",
+      "access": "rw",
+      "enumLabels": [
+        {
+          "id": 0,
+          "label": "Normal"
+        },
+        {
+          "id": 1,
+          "label": "Inverted"
+        }
+      ],
+      "displayRange": {
+        "min": 0,
+        "max": 1,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "0 normal · 1 inverted"
+    },
+    {
+      "id": "input_gain_tracking",
+      "name": "Input Gain Tracking",
+      "path": "/channel/{channel}/input/gain_tracking",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "channel_name",
+      "name": "Channel Name",
+      "path": "/channel/{channel}/input/name",
+      "scope": "channel",
+      "kind": "string",
+      "category": "Channel Input",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",s",
+      "note": ""
+    },
+    {
+      "id": "fader",
+      "name": "Fader Level",
+      "path": "/channel/{channel}/input/fader",
+      "scope": "channel",
+      "kind": "float",
+      "min": -90,
+      "max": 10,
+      "step": 0.5,
+      "unit": "dB",
+      "fadeable": true,
+      "negativeInfinityAtMin": true,
+      "category": "Channel",
+      "access": "rw",
+      "displayRange": {
+        "min": -90,
+        "max": 10,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": "Module clamps at −90 dB and displays −inf. Source reports a desk floor of −150 dB. Check normalisation."
+    },
+    {
+      "id": "total_gain",
+      "name": "Total Channel Gain",
+      "path": "/channel/{channel}/total/gain",
+      "scope": "channel",
+      "kind": "float",
+      "min": -150,
+      "max": 30,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Channel",
+      "access": "r",
+      "displayRange": {
+        "min": -150,
+        "max": 30,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": "Feedback and query only. No gain write."
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "path": "/channel/{channel}/pan",
+      "scope": "channel",
+      "kind": "float",
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "fadeable": true,
+      "category": "Channel",
+      "access": "rw",
+      "displayRange": {
+        "min": -1,
+        "max": 1,
+        "step": 0.01
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "mute",
+      "name": "Mute",
+      "path": "/channel/{channel}/mute",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Channel",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "solo",
+      "name": "Solo",
+      "path": "/channel/{channel}/solo",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Channel",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "eq_enabled",
+      "name": "EQ Enabled",
+      "path": "/channel/{channel}/eq/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "eq_highpass_frequency",
+      "name": "EQ Highpass Frequency",
+      "path": "/channel/{channel}/eq/highpass/frequency",
+      "scope": "channel",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_highpass_enabled",
+      "name": "EQ Highpass Enabled",
+      "path": "/channel/{channel}/eq/highpass/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "eq_lowpass_frequency",
+      "name": "EQ Lowpass Frequency",
+      "path": "/channel/{channel}/eq/lowpass/frequency",
+      "scope": "channel",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_lowpass_enabled",
+      "name": "EQ Lowpass Enabled",
+      "path": "/channel/{channel}/eq/lowpass/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "eq_band_frequency",
+      "name": "EQ Band Frequency",
+      "path": "/channel/{channel}/eq/{band}/frequency",
+      "scope": "eqband",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_band_gain",
+      "name": "EQ Band Gain",
+      "path": "/channel/{channel}/eq/{band}/gain",
+      "scope": "eqband",
+      "kind": "float",
+      "min": -18,
+      "max": 18,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": -18,
+        "max": 18,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": "±18 dB is a correction of the reported 18…18 export."
+    },
+    {
+      "id": "eq_band_q",
+      "name": "EQ Band Q",
+      "path": "/channel/{channel}/eq/{band}/q",
+      "scope": "eqband",
+      "kind": "float",
+      "min": 0.1,
+      "max": 20,
+      "step": 0.1,
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 0.1,
+        "max": 20,
+        "step": 0.1
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_band_dyn_threshold",
+      "name": "EQ Band Dynamic Threshold",
+      "path": "/channel/{channel}/eq/{band}/dyn/threshold",
+      "scope": "eqband",
+      "kind": "float",
+      "min": -60,
+      "max": 0,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": -60,
+        "max": 0,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_band_dyn_ratio",
+      "name": "EQ Band Dynamic Ratio",
+      "path": "/channel/{channel}/eq/{band}/dyn/ratio",
+      "scope": "eqband",
+      "kind": "float",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 1,
+        "max": 10,
+        "step": 0.1
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_band_dyn_attack",
+      "name": "EQ Band Dynamic Attack",
+      "path": "/channel/{channel}/eq/{band}/dyn/attack",
+      "scope": "eqband",
+      "kind": "float",
+      "min": 0.0005,
+      "max": 0.1,
+      "step": 0.0005,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 0.5,
+        "max": 100,
+        "step": 0.5,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_band_dyn_release",
+      "name": "EQ Band Dynamic Release",
+      "path": "/channel/{channel}/eq/{band}/dyn/release",
+      "scope": "eqband",
+      "kind": "float",
+      "min": 0.01,
+      "max": 10,
+      "step": 0.01,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {
+        "min": 10,
+        "max": 10000,
+        "step": 10,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "eq_band_dyn_enabled",
+      "name": "EQ Band Dynamic Enabled",
+      "path": "/channel/{channel}/eq/{band}/dyn/enabled",
+      "scope": "eqband",
+      "kind": "bool",
+      "category": "Equaliser",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "dyn1_enabled",
+      "name": "Dyn 1 Enabled",
+      "path": "/channel/{channel}/dyn1/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "dyn1_mode",
+      "name": "Dyn 1 Mode",
+      "path": "/channel/{channel}/dyn1/mode",
+      "scope": "channel",
+      "kind": "int",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 10,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "0–10 is a module assumption. No enum names supplied."
+    },
+    {
+      "id": "dyn1_crossover_low",
+      "name": "Dyn 1 Sidechain Lowpass Filter",
+      "path": "/channel/{channel}/dyn1/crossover_low",
+      "scope": "channel",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_crossover_high",
+      "name": "Dyn 1 Sidechain Highpass Filter",
+      "path": "/channel/{channel}/dyn1/crossover_high",
+      "scope": "channel",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_threshold",
+      "name": "Dyn 1 Threshold",
+      "path": "/channel/{channel}/dyn1/{band}/threshold",
+      "scope": "dynband",
+      "kind": "float",
+      "min": -60,
+      "max": 0,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": -60,
+        "max": 0,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_ratio",
+      "name": "Dyn 1 Ratio",
+      "path": "/channel/{channel}/dyn1/{band}/ratio",
+      "scope": "dynband",
+      "kind": "float",
+      "min": 1,
+      "max": 50,
+      "step": 0.1,
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 1,
+        "max": 50,
+        "step": 0.1
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_gain",
+      "name": "Dyn 1 Makeup Gain",
+      "path": "/channel/{channel}/dyn1/{band}/gain",
+      "scope": "dynband",
+      "kind": "float",
+      "min": 0,
+      "max": 40,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 40,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_attack",
+      "name": "Dyn 1 Attack",
+      "path": "/channel/{channel}/dyn1/{band}/attack",
+      "scope": "dynband",
+      "kind": "float",
+      "min": 0.0005,
+      "max": 0.1,
+      "step": 0.0005,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 0.5,
+        "max": 100,
+        "step": 0.5,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_release",
+      "name": "Dyn 1 Release",
+      "path": "/channel/{channel}/dyn1/{band}/release",
+      "scope": "dynband",
+      "kind": "float",
+      "min": 0.005,
+      "max": 0.1,
+      "step": 0.005,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 5,
+        "max": 100,
+        "step": 5,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn1_knee",
+      "name": "Dyn 1 Knee",
+      "path": "/channel/{channel}/dyn1/{band}/knee",
+      "scope": "dynband",
+      "kind": "int",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 10,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "0–10 is a module assumption. No enum names supplied."
+    },
+    {
+      "id": "dyn1_listen",
+      "name": "Dyn 1 Listen",
+      "path": "/channel/{channel}/dyn1/{band}/listen",
+      "scope": "dynband",
+      "kind": "bool",
+      "category": "Dynamics 1",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "dyn2_enabled",
+      "name": "Dyn 2 Enabled",
+      "path": "/channel/{channel}/dyn2/enabled",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "dyn2_mode",
+      "name": "Dyn 2 Mode",
+      "path": "/channel/{channel}/dyn2/mode",
+      "scope": "channel",
+      "kind": "int",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 10,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "0–10 is a module assumption. No enum names supplied."
+    },
+    {
+      "id": "dyn2_gain",
+      "name": "Dyn 2 Gain",
+      "path": "/channel/{channel}/dyn2/gain",
+      "scope": "channel",
+      "kind": "float",
+      "min": 0,
+      "max": 40,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 40,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_threshold",
+      "name": "Dyn 2 Threshold",
+      "path": "/channel/{channel}/dyn2/threshold",
+      "scope": "channel",
+      "kind": "float",
+      "min": -60,
+      "max": 0,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": -60,
+        "max": 0,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_range",
+      "name": "Dyn 2 Range",
+      "path": "/channel/{channel}/dyn2/range",
+      "scope": "channel",
+      "kind": "float",
+      "min": -90,
+      "max": 0,
+      "step": 0.5,
+      "unit": "dB",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": -90,
+        "max": 0,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_ratio",
+      "name": "Dyn 2 Ratio",
+      "path": "/channel/{channel}/dyn2/ratio",
+      "scope": "channel",
+      "kind": "float",
+      "min": 1,
+      "max": 50,
+      "step": 0.1,
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 1,
+        "max": 50,
+        "step": 0.1
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_attack",
+      "name": "Dyn 2 Attack",
+      "path": "/channel/{channel}/dyn2/attack",
+      "scope": "channel",
+      "kind": "float",
+      "min": 0.0005,
+      "max": 0.1,
+      "step": 0.0005,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 0.5,
+        "max": 100,
+        "step": 0.5,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_hold",
+      "name": "Dyn 2 Hold",
+      "path": "/channel/{channel}/dyn2/hold",
+      "scope": "channel",
+      "kind": "float",
+      "min": 0.002,
+      "max": 2,
+      "step": 0.002,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 2,
+        "max": 2000,
+        "step": 2,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_release",
+      "name": "Dyn 2 Release",
+      "path": "/channel/{channel}/dyn2/release",
+      "scope": "channel",
+      "kind": "float",
+      "min": 0.005,
+      "max": 0.1,
+      "step": 0.005,
+      "unit": "s",
+      "display": {
+        "unit": "ms",
+        "scale": 1000
+      },
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 5,
+        "max": 100,
+        "step": 5,
+        "unit": "ms"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_knee",
+      "name": "Dyn 2 Knee",
+      "path": "/channel/{channel}/dyn2/knee",
+      "scope": "channel",
+      "kind": "int",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 0,
+        "max": 10,
+        "step": 1
+      },
+      "query": true,
+      "tag": ",i",
+      "note": "0–10 is a module assumption. No enum names supplied."
+    },
+    {
+      "id": "dyn2_listen",
+      "name": "Dyn 2 Listen",
+      "path": "/channel/{channel}/dyn2/listen",
+      "scope": "channel",
+      "kind": "bool",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": ""
+    },
+    {
+      "id": "dyn2_lowpass",
+      "name": "Dyn 2 Lowpass Filter",
+      "path": "/channel/{channel}/dyn2/lowpass",
+      "scope": "channel",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "dyn2_highpass",
+      "name": "Dyn 2 Highpass Filter",
+      "path": "/channel/{channel}/dyn2/highpass",
+      "scope": "channel",
+      "kind": "float",
+      "min": 20,
+      "max": 20000,
+      "step": 1,
+      "unit": "Hz",
+      "category": "Dynamics 2",
+      "access": "rw",
+      "displayRange": {
+        "min": 20,
+        "max": 20000,
+        "step": 1,
+        "unit": "Hz"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "send_level",
+      "name": "Aux Send Level",
+      "path": "/channel/{channel}/send/{send}/level",
+      "scope": "send",
+      "kind": "float",
+      "min": -90,
+      "max": 10,
+      "step": 0.5,
+      "unit": "dB",
+      "fadeable": true,
+      "negativeInfinityAtMin": true,
+      "category": "Aux Sends & Group Assign",
+      "access": "rw",
+      "displayRange": {
+        "min": -90,
+        "max": 10,
+        "step": 0.5,
+        "unit": "dB"
+      },
+      "query": true,
+      "tag": ",f",
+      "note": "Code allows +10 dB. HELP and the reported export stop at 0 dB. Module displays −90 as −inf."
+    },
+    {
+      "id": "send_enabled",
+      "name": "Aux Send On / Group Assign",
+      "path": "/channel/{channel}/send/{send}/enabled",
+      "scope": "send",
+      "kind": "bool",
+      "category": "Aux Sends & Group Assign",
+      "access": "rw",
+      "displayRange": {},
+      "query": true,
+      "tag": ",T / ,F",
+      "note": "Send on/off or group assignment, depending on destination."
+    },
+    {
+      "id": "send_pan",
+      "name": "Aux Send Pan / Balance",
+      "path": "/channel/{channel}/send/{send}/pan",
+      "scope": "send",
+      "kind": "float",
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "fadeable": true,
+      "category": "Aux Sends & Group Assign",
+      "access": "rw",
+      "displayRange": {
+        "min": -1,
+        "max": 1,
+        "step": 0.01
+      },
+      "query": true,
+      "tag": ",f",
+      "note": ""
+    },
+    {
+      "id": "console_ping",
+      "name": "Query Console Connection (ping)",
+      "path": "/console/ping",
+      "scope": "global",
+      "kind": "trigger",
+      "category": "Console",
+      "access": "w",
+      "displayRange": {},
+      "query": false,
+      "tag": ",",
+      "note": "Keepalive every 3 seconds. Watch for /console/pong."
+    },
+    {
+      "id": "console_resend",
+      "name": "Resend All Properties",
+      "path": "/console/resend",
+      "scope": "global",
+      "kind": "trigger",
+      "category": "Console",
+      "access": "rw",
+      "displayRange": {},
+      "query": false,
+      "tag": ",",
+      "note": "Requests a burst of property reports. Table says rw. No dedicated reply payload is defined."
+    },
+    {
+      "id": "pong",
+      "name": "Ping response",
+      "path": "/console/pong",
+      "note": "Transport consumes this reply without reading its arguments.",
+      "category": "Console",
+      "scope": "global",
+      "kind": "unspecified",
+      "access": "r",
+      "query": false,
+      "tag": "unknown"
+    },
+    {
+      "id": "counts",
+      "name": "Channel counts",
+      "path": "/console/channel/counts",
+      "note": "Logs all values. Types, order and count are unspecified. Does not select layout.",
+      "category": "Console",
+      "scope": "global",
+      "kind": "unspecified",
+      "access": "r",
+      "query": false,
+      "tag": "unknown"
+    }
+  ],
+  "defaultBandBase": 0,
+  "eq": [
+    {
+      "id": 0,
+      "label": "Band 1 (LF)"
+    },
+    {
+      "id": 1,
+      "label": "Band 2 (LMF)"
+    },
+    {
+      "id": 2,
+      "label": "Band 3 (HMF)"
+    },
+    {
+      "id": 3,
+      "label": "Band 4 (HF)"
+    }
+  ],
+  "dyn": [
+    {
+      "id": 0,
+      "label": "Band 1 (Low / single-band)"
+    },
+    {
+      "id": 1,
+      "label": "Band 2 (Mid)"
+    },
+    {
+      "id": 2,
+      "label": "Band 3 (High)"
+    }
+  ],
+  "defaults": {
+    "consolePort": 8000,
+    "localPort": 9000,
+    "normalise": false,
+    "boolFormat": "auto",
+    "pollSeconds": 60
+  }
+}

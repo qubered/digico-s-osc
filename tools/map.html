@@ -1,0 +1,45 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>DiGiCo S • OSC reference</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1450;padding:26px 4%;background:#10171c;color:#e6edf2;font:15px/1.5 system-ui}header,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:clamp(24px,4vw,40px);letter-spacing:-1px;margin:6px 0}b,a,summary,code{color:#72e4c9}small,label,th{color:#abc0ca;font-size:13px}small{display:block}details{margin:16px 0;background:#1a262e;padding:12px 16px;border-radius:8px}summary,button,select{cursor:pointer}input,select,button{color:inherit;background:#1d2b34;border:1px solid #3c505a;border-radius:6px;padding:9px;font:inherit;max-width:100%}select{display:block}input{flex:1;min-width:180px}nav{align-items:end;margin:15px 0}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:12px 10px;border-bottom:1px solid #304049;vertical-align:top}th{background:#20303a}td:first-child{width:23%}td:last-child{width:26%}tr:hover{background:#19262c}code{white-space:nowrap;font-size:14px}button{padding:3px 8px;font-size:12px}article{overflow:auto}pre{white-space:pre-wrap}p{max-width:95ch}strong{color:#ffcb84}footer{margin:20px 0}
+</style>
+<header><div><b>S21 &nbsp; / &nbsp; S31 &nbsp; · &nbsp; OSC OVER UDP</b><h1>DiGiCo S-Series</h1></div><div>61 commands &nbsp; + &nbsp; 2 inbound messages<small>Companion source 88e73fb · Offline reference</small></div></header>
+<details open><summary>Connection and message format</summary>
+<p>In Extensions → OSC Control, enable OSC, add the controller’s IP and enable both directions. Companion sends to console UDP <b>8000</b> and listens on <b>9000</b> by default. Match both to the desk. The module requests a resend on connection and every 60 seconds by default.</p>
+<p>Send <code>/console/ping ,</code> to check for <code>/console/pong</code>. On rows marked Query, send the same address with an empty argument list to request feedback. A comma alone is the empty OSC type string. <strong>Triggers execute with no arguments.</strong> Examples show decoded OSC notation. Copy takes just the address. This page sends no traffic.</p>
+<p>RW = set and receive · R = receive only, with query where marked · W = trigger. Float32 uses ,f and int32 uses ,i. Strings use ,s. Auto starts with ,T or ,F (no payload) and follows the latest incoming boolean format. Normalisation maps floats to (value − min) / (max − min). Integers stay unchanged. Select boolean encoding separately. Time fields use seconds on the native wire even when Companion displays milliseconds.</p></details>
+<details><summary>Channel numbering, routing and limits</summary><p>Inputs 1–48 or 1–60. Buses 70–85 or 70–93. Default Aux 1–10 = 70–79 and Group 1 onward = 80 onward. Bus numbers survive mode changes. The help mentions 94, which the module omits. Matrix 100–107 · Control Group 110–119 · Master 120.</p>
+<p>Send destinations use the destination OSC number. EQ bands default to 0–3 (LF through HF), Dynamics 1 to 0–2 (low/single, mid, high). One-based mode adds one to both. Dynamics 2 has no band index. Fades, relative moves and toggles are local actions. Custom OSC permits arbitrary paths outside this map.</p>
+<p>These are module choices. Channel processing, routing, band numbering and parameter queries need confirmation on your desk. Check incoming OSC logs while moving a known control in a test session. Steps are Companion settings, not protocol resolution. The standard layout is inferred from the expanded layout.</p></details>
+<nav><label>Layout<select id=layout><option value=expanded_60_24>60 / 24</option><option value=standard_48_16>48 / 16</option></select></label><label>Channel<select id=ch></select></label><label>Destination<select id=dest></select></label><label>EQ<select id=eq></select></label><label>Dyn 1<select id=dyn></select></label><label>Band base<select id=base><option value=0>Zero</option><option value=1>One</option></select></label></nav>
+<nav><input type=search id=q placeholder="Search name, ID or path"><select aria-label=Category id=cat><option value="">All categories</option></select><select aria-label=Units id=units><option>Native</option><option>Normalised</option></select><select aria-label=Boolean id=bool><option>Boolean tags</option><option>Integer 0/1</option><option>Text</option></select></nav>
+<p id=status></p><article><table><thead><tr><th>Parameter</th><th>Address &amp; example argument</th><th>Wire range</th><th>Access &amp; source notes</th></tr></thead><tbody id=rows></tbody></table></article>
+<footer><a id=src>View pinned source ↗</a><details><summary>MIT licence</summary><pre id=lic></pre></details></footer>
+<script>
+const D=DATA_HERE,$=id=>document.getElementById(id),v=id=>$(id).value
+$('src').href=D.source;$('lic').textContent=D.license
+function fill(id,list){$(id).replaceChildren(...list.map(x=>new Option(x.label,x.osc??x.id)))}
+function layout(){let m=D.layouts[v('layout')];fill('ch',m.channels);fill('dest',m.sends)}
+layout();fill('eq',D.eq);fill('dyn',D.dyn)
+for(let c of new Set(D.parameters.map(p=>p.category)))$('cat').add(new Option(c,c))
+function render(){
+let count=0,html=''
+for(let p of D.parameters){
+let a=p.path.replace('{channel}',v('ch')).replace('{send}',v('dest')).replace('{band}',+v(p.scope==='eqband'?'eq':'dyn') + +v('base'))
+if(v('cat')&&v('cat')!==p.category||![p.name,p.category,a,p.path,p.id].join(' ').toLowerCase().includes(v('q').trim().toLowerCase()))continue
+count++
+let n=p.kind==='float'&&$('units').selectedIndex, x=p.min>0?p.min:p.max<0?p.max:0
+if(p.id==='fader'||p.id==='send_level')x=-12
+if(p.unit==='Hz')x=1000
+let arg=p.tag,range='No arguments'
+if(p.min!=null){arg+=' '+(n?Number(((x-p.min)/(p.max-p.min)).toFixed(8)):x);range=n?'0 … 1':p.min+' … '+p.max+' '+(p.unit||'');range+='<small>'+(n?'Native '+p.min+' … '+p.max+' '+(p.unit||''):'Step '+p.step)+'</small>';if(p.display)range+='<small>UI '+p.displayRange.min+' … '+p.displayRange.max+' ms</small>'}
+if(p.kind==='bool'){let j=$('bool').selectedIndex;arg=[',T',',i 1',',s "true"'][j];range=['T / F','1 / 0','"true" / "false"'][j]}
+if(p.kind==='string'){arg=',s "Vox"';range='String'}
+if(p.kind==='unspecified'){arg='';range='Unspecified'}
+if(p.access==='r'&&p.query)arg+=' (RX)'
+html+='<tr><td>'+p.name+'<small>'+p.category+' · '+p.id+'</small></td><td><code>'+a+'</code> <button data-path="'+a+'">Copy</button><small>'+arg+'</small><small>'+ (p.path===a?'':p.path)+'</small></td><td>'+range+'</td><td><b>'+p.access.toUpperCase()+(p.query?' · Query':'')+'</b><small>'+p.note+'</small></td></tr>'
+}
+$('rows').innerHTML=html;$('status').textContent=count+' of 63 entries · '+D.layouts[v('layout')].count.toLocaleString('en')+' candidate addresses in this layout · Hardware support unverified'
+}
+$('layout').oninput=layout;document.oninput=render;render()
+$('rows').onclick=async e=>{let b=e.target;if(!b.dataset.path)return;try{await navigator.clipboard.writeText(b.dataset.path);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)}catch{window.prompt('Copy address',b.dataset.path)}}
+</script></html>

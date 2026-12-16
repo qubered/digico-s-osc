@@ -1,0 +1,47 @@
+phase,direction,path,args,detail
+01 Config,TX,/Snapshots/Current_Snapshot/?,none,"Request 1 of 9, back-to-back"
+01 Config,TX,/Console/Name/?,none,"Request 2 of 9, back-to-back"
+01 Config,TX,/Console/Session/Filename/?,none,"Request 3 of 9, back-to-back"
+01 Config,TX,/Console/Channels/?,none,"Request 4 of 9, back-to-back"
+01 Config,TX,/Console/Input_Channels/modes/?,none,"Request 5 of 9, back-to-back"
+01 Config,TX,/Console/Aux_Outputs/modes/?,none,"Request 6 of 9, back-to-back"
+01 Config,TX,/Console/Aux_Outputs/types/?,none,"Request 7 of 9, back-to-back"
+01 Config,TX,/Console/Group_Outputs/modes/?,none,"Request 8 of 9, back-to-back"
+01 Config,TX,/Console/Multis/?,none,"Request 9 of 9, back-to-back"
+02 Replies,RX,/Snapshots/Current_Snapshot,integer index,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Name,"string, model and serial split at first space",Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Session/Filename,optional string,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Multis,integer,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Aux_Outputs/types,"per slot, 1 aux or 0 group",Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Input_Channels/modes,"per slot, 1 mono or 2 stereo",Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Aux_Outputs/modes,"per slot, 1 mono or 2 stereo",Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Group_Outputs/modes,"per slot, 1 mono or 2 stereo",Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Input_Channels,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Aux_Outputs,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Group_Outputs,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Matrix_Outputs,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Control_Groups,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Graphic_EQ,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Matrix_Inputs,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+02 Replies,RX,/Console/Talkback_Outputs,count,Collect for 5 s. Counts may arrive together after /Console/Channels/?.
+03 Layout,TX,/Layout/Layout/Banks/?,none,After configuration window
+04 Banks,RX,/Layout/Layout/Banks,"side, bank number, label, two unknown fields, repeated family and index or 0 for empty",Collect for another 5 s. Accept late config. Captured 10 banks with 10 positions each.
+05 Clear,TX,/Meters/clear,none,Best effort. A completed timer alone does not confirm connectivity.
+06 Feedback,TX,/{family}/{n}/{suffix}/?,none,Generic Pad query. Captured app polls faders then visible strip controls. Direct handshake ends after clear.
+06 Feedback,RX,/{family}/{n}/{suffix},first typed value,Same address without /?. Snapshot changes and runtime config are separate events.
+07 Metering,TX,/Input_Channels/{n}/Channel_Input/post_meter,"slot, 1",Capture only. Argument tags and second field meaning unknown. Not emitted by direct handshake.
+07 Metering,RX,/Meters/values,"repeated slot, raw value",May arrive before clear. Parser accepts numeric pairs. No proven calibration or slot lifetime.
+08 Trace extras,TX,/Snapshots/Surface_Snapshot/?,none,Captured app only. Omitted from direct handshake.
+08 Trace extras,RX,/Snapshots/Surface_Snapshot,0 observed,Not decoded by the snapshot handler.
+08 Trace extras,RX,/Input_Channels/{n}/Channel_Input/main/alt_in,0 observed,Captured spelling differs from parser and query.
+08 Trace extras,TX,/Input_Channels/5/Cgs_level/?,none,Single case variant in transcript. Prefer CGs_level.
+09 Diagram only,TX?,/Input_Channels/{n}/EQ/flatten,unknown,Diagram only. No encoder or confirmation. Do not assume a query is safe.
+09 Diagram only,TX?,/Group_Outputs/{n}/Group_Send/{group}/group,unknown,Diagram only. No matching S21_HiJack parameter.
+10 GP system,TX/RX,/digico/snapshots/fire,integer,HiJack GP codec
+10 GP system,TX,/digico/snapshots/fire/next,none,Companion /digico/snapshots/next
+10 GP system,TX,/digico/snapshots/fire/previous,none,Companion /digico/snapshots/previous
+10 GP system,TX/RX,/console/ping,none,HiJack GP codec
+10 GP system,TX,/console/resend,none,HiJack GP codec
+10 GP system,TX/RX,/console/pong,none,HiJack GP codec
+10 GP system,TX/RX,/console/channel/counts,"empty query → inputs, aux, groups, CG, matrices, master",HiJack GP codec
+10 GP system,RX,/console/channel/counts/{type},integer,Legacy parser compatibility

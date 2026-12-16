@@ -1,0 +1,71 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>DiGiCo S-Series • Dual OSC map</title>
+<style>STYLE
+body{max-width:1680px;padding:26px 3%;font-size:14px}h1{margin:0}h2{font-size:21px}td:first-child{width:16%}td:last-child{width:23%}td{padding:13px 9px}code{white-space:normal;overflow-wrap:anywhere;font-size:13px}td code{display:block}nav button{font-size:15px;padding:9px 14px}button.active{background:#72e4c9;color:#10171c}article{max-height:69vh}th{position:sticky;top:0;z-index:2}table{min-width:850px}select,input{font-size:14px}input[type=number]{min-width:0;width:72px;display:block}small{margin:4px 0}section{padding:8px 0}summary{font-size:15px}strong{font-weight:500}textarea{width:95%;background:#111b21;color:#e6edf2;padding:12px;border:1px solid #53717e;border-radius:6px}#decoded{color:#72e4c9}#tabs{border-bottom:1px solid #33464f;padding-bottom:14px}p{max-width:112ch}details{margin:10px 0}button{margin:2px 3px 2px 0}a{margin-right:12px}#legacy{width:100%;height:80vh;border:none}label{display:block}#q{max-width:530px}#info{color:#b9cbd4}#grid td:nth-child(2){width:31%}#grid td:nth-child(3){width:28%}#grid td:last-child{width:25%}
+</style>
+<header><div><b>S21 &nbsp; / &nbsp; S31 &nbsp; · &nbsp; PROTOCOL REFERENCE &nbsp; 02</b><h1>DiGiCo S-Series</h1></div><div>44 shared &nbsp; · &nbsp; 18 iPad only &nbsp; · &nbsp; 12 GP only<small>Offline · No network commands · Hardware testing pending</small></div></header>
+<nav id=tabs></nav>
+<main>
+<section>
+<details><summary>How to read the two protocols</summary>
+<p>Choose a family to generate example paths. “All families” shows each parameter once with its first eligible family. Copy takes the address only. Pad query adds <code>/?</code> with zero arguments. Feedback arrives at the plain address. GP reads use the plain address with zero arguments. These are encoder and parser capabilities. A query button does not establish a reply on every strip.</p>
+<p>HiJack prefers GP and falls back to Pad for unmapped controls. The GP column uses HiJack’s export ranges. Open Companion to see the original module’s limits, normalisation and boolean choices. Pad limits are hints from the iPad diagram and matching GP rows. Check your desk before writing. GP total gain is read-only.</p>
+<p>EQ low to high maps to 4, 3, 2, 1 on Pad. Compressor low, mid, high map to 1, 3, 2. Most low-band paths omit the suffix. Control group 1 uses index 0. GEQ bands run 1–32. The master strip uses GP 120. Group_Send/17 controls assignment, not the master fader.</p></details>
+<details><summary>Bus and address conflicts to check on the desk</summary><p>The captured 48-input session uses Aux_Outputs 1–8 and Group_Outputs 9–17. Both counts are 17. Use the types array and layout together. HiJack also models groups by ordinal in parts of its code. The example builder uses the selected Pad wire number directly and leaves GP bus strip numbers symbolic. GP bus slots 1–24 correspond to strip numbers 70–93. Confirm the live split before converting. Companion assumes 10 auxes and HiJack defaults to 8.</p>
+<p>The send selector represents a bus slot. The Companion illustration assumes a linear GP destination of 69 + slot. HiJack encodes the slot directly. Verify by moving a send and observing both paths. For the name and fader conflicts, the HiJack export omits /input. Field note 14 documents a matrix fader at /channel/106/fader. Snapshot navigation differs too. See Session for both variants.</p></details>
+<nav><input id=q type=search placeholder="Find a parameter, path or Companion ID"><select id=scope aria-label="Protocol"><option>All mappings</option><option>Shared</option><option>iPad only</option><option>GP only</option><option>Captured reports</option></select><select id=fam aria-label="Family"><option value="">All families</option></select></nav>
+<nav id=choices><label>Strip number¹<select id=n></select></label><label>EQ<select id=eq><option>Low</option><option>Lo mid</option><option>Hi mid</option><option>High</option></select></label><label>Dynamics 1<select id=dyn><option>Low / single</option><option>Mid</option><option>High</option></select></label></nav>
+<small>¹ For control groups select the human number. For buses select the captured wire number. The selectors show possible indices across sessions.</small>
+<p id=info></p><article><table id=grid><thead><tr><th>Parameter</th><th>iPad · write / feedback</th><th>GP OSC · HiJack</th><th>Evidence and exceptions</th></tr></thead><tbody id=result></tbody></table></article></section>
+<section hidden><h2>Direct connection and feedback</h2>
+<p>Enable the iPad controller on the console. Bind the local UDP listener before sending and match the configured remote and return ports. These are independent of GP settings. Mode 2 initiates the queries below. Mode 3 forwards traffic in both directions and lets the physical iPad initiate the session.</p>
+<p>HiJack sends nine empty queries, listens for 5 seconds, asks for banks, listens for another 5 seconds and clears meters. Those waits are software choices. Require a valid response before assuming a desk is connected. The captured app repeats some requests, includes Surface_Snapshot, then requests faders and visible channel state. It also registers meters. Rows 08–10 are supplementary, outside the direct sequence.</p>
+<details open><summary>Keeping feedback in sync</summary><p>Start from unknown values. Request each required Pad parameter with /? and store the first argument of its unsuffixed report. GP uses /console/resend and individual empty queries to fill missing values. A dump can omit channels. Preserve changes to bus modes and snapshot index. Reconcile the same parameter from both surfaces after converting pan and band numbers.</p>
+<p>Pad toggles transmit float 0 or 1. HiJack accepts T/F, integer or finite float feedback. Enums use integers. Pan and send pan use (signed + 1) / 2 on transmit and 2 × Pad − 1 on receive. Levels use dB. HiJack screens matching writes for 500 ms with a float tolerance of 0.01 to avoid replaying echoes. These are client heuristics.</p>
+<p>The sender uses ordinary OSC/UDP. The receiver also tries a NUL-terminated address padded to four bytes without type tags and optional whitespace-separated text. This fallback can split names with spaces. Preserve raw packets when decoding is ambiguous.</p></details>
+<nav><input type=search id=filter placeholder="Filter paths, directions and phases"></nav><article><table><thead><tr><th>Phase</th><th>Direction and path</th><th>Arguments</th><th>Interpretation</th></tr></thead><tbody id=events></tbody></table></article></section>
+<section hidden><h2>Meter registration and raw feedback</h2>
+<p><strong>One captured packet, no proven dB scale.</strong> The trace shows /Meters/values before /Meters/clear. Later the iPad sends /Input_Channels/{n}/Channel_Input/post_meter with two numbers. The first looks like a slot. The second is always 1. Its meaning and the OSC argument tags are unconfirmed.</p>
+<p>Inputs 1–9 request slots 0–8. Input 10 requests 10, while the earlier packet ends at 9. The two events cannot be paired reliably. Retain slot IDs, reset registration context on clear or reconnection, and verify by exercising one channel at a time. Do not interpret 127 as silence or clipping without calibration.</p>
+<p>Direct mode sends clear and skips meter state updates. The proxy forwards the stream but excludes it from routine capture. The parser accepts integer or finite float pairs and converts the index to an unsigned byte. The inspector below requires whole slots and flags incomplete pairs.</p>
+<h2>Inspect a decoded meter packet</h2><textarea aria-label="Decoded meter message" id=raw rows=3></textarea><pre id=decoded></pre><button id=reset>Restore captured packet</button>
+<h2>Registration requests from the transcript</h2><article><table><thead><tr><th>Line</th><th>iPad → S21</th><th>Slot</th><th>Second value</th></tr></thead><tbody id=meters></tbody></table></article></section>
+<section hidden><iframe id=legacy title="Original Companion reference"></iframe></section>
+<section hidden><h2>Source and verification</h2><p>Companion 88e73fb and S21_HiJack ef48bc8. All 56 GP parameter templates were matched by function. Six compressor controls have special low-band paths. The 62 Pad controls therefore use 68 encoder patterns. Session messages are counted separately. Source code and text captures do not prove model or firmware coverage.</p><p id=links></p><pre id=checks></pre><p>The transcript is text, so OSC tags and packet timing cannot be recovered from it. The 444-line check classifies addresses, including spelling differences. It does not validate every possible value or direction. S21_HiJack’s field notes document physical S21 tests for EQ reversal and the compressor swap. No S31 capture was assumed.</p><details><summary>Licences</summary><pre id=licenses></pre></details></section>
+</main>
+<script>
+const D=DATA, $=x=>document.getElementById(x),v=x=>$(x).value,idx=x=>$(x).selectedIndex
+function tab(i){document.querySelectorAll('main>section').forEach((s,j)=>s.hidden=i!==j);document.querySelectorAll('#tabs button').forEach((b,j)=>b.className=i===j?'active':'');if(i===3&&!$('legacy').srcdoc)$('legacy').srcdoc=LEGACY}
+;['Address map','Session & feedback','Metering','Companion','Sources'].forEach((x,i)=>{let b=document.createElement('button');b.textContent=x;b.onclick=()=>tab(i);$('tabs').append(b)});tab(0)
+D.families.forEach(x=>$('fam').add(new Option(x.replaceAll('_',' '),x)))
+function nums(id,max){let x=$(id);x.replaceChildren();for(let i=1;i<=max;i++)x.add(new Option(i,i))}
+for(let [id,title,max] of [['send','Aux slot',24],['group','Group',24],['matrix','Matrix out',8],['geq','GEQ band',32]]){$('choices').insertAdjacentHTML('beforeend','<label>'+title+'<select id="'+id+'"></select></label>');nums(id,max)}
+$('group').remove(16)
+function family(){nums('n',[1,60,24,24,8,10,16,10][idx('fam')]);$('n').disabled=!idx('fam')}
+family();$('fam').oninput=family
+function addr(a,query=false){return a?'<code>'+a+'</code><button data-copy="'+a+'">Copy</button>'+(query?'<button data-copy="'+a+'/?">Copy query</button>':''):'—'}
+function draw(){
+let html='',count=0
+for(let r of D.crosswalk){
+let f=v('fam')||r.families[0],j=D.families.indexOf(f),n=+v('n'),slot=+v('send'),di=idx('dyn'),ei=idx('eq')
+if(!r.families.includes(f))continue
+if(![true,r.gp&&r.ipad,!r.gp,!r.ipad,r.trace_reports.includes(f)][idx('scope')])continue
+let vars={family:f,n:j===4?n-1:n,channel:[n,'{busOSC}','{busOSC}',99+n,109+n,null,null][j],band:r.key.startsWith('Eq')?ei:di,eq:4-ei,dyn:[1,3,2][di],geq:v('geq'),send:slot,group:v('group'),matrix:v('matrix')}
+let fill=(x,s=slot)=>x.replace(/\{(\w+)\}/g,(_,k)=>k==='send'?s:vars[k])
+let a=fill(!di&&r.ipad_first||r.ipad),g=j>4?'':fill(r.gp),c=j>4?'':fill(r.companion,69+slot),p=D.parameters.find(x=>x.id===r.gp_id)
+if(![r.name,r.key,r.gp_id,r.ipad,r.gp,a,g,c,...r.families].join(' ').toLowerCase().includes(v('q').toLowerCase().trim()))continue
+count++
+html+='<tr><td>'+r.name+'<small>'+r.key+'</small></td><td>'+addr(a,true)+(a?'<small>,'+r.ipad_tag+' · '+r.ipad_range_hint+'</small>':'')+'</td><td>'+(g.includes('{')?'<code>'+g+'</code>':addr(g))+(g?'<small>'+p.tag+' · '+r.gp_table_range+' '+(p.unit||'')+(p.access==='r'?' · RX only':'')+'</small>':'')+(g!==c?'<strong>Companion</strong><code>'+c+'</code>':'')+'</td><td>'+(r.trace_reports.includes(f)?'<b>Report in trace</b>':a?'Pad codec':'GP only')+'<small>'+r.notes+'</small></td></tr>'
+}
+$('info').textContent=count+' rows · '+(v('fam')||'First eligible strip per row')+' · Pad query adds /? · GP query has no arguments'
+$('result').innerHTML=html||'<tr><td colspan=4>No matching controls. Try All families or clear the search.</td></tr>'
+}
+function events(){ $('events').innerHTML=D.session.filter(x=>Object.values(x).join(' ').toLowerCase().includes(v('filter').toLowerCase())).map(x=>'<tr><td>'+x.phase+'</td><td><b>'+x.direction+'</b>'+addr(x.path)+'</td><td>'+x.args+'</td><td>'+x.detail+'</td></tr>').join('')}
+$('meters').innerHTML=D.meterRegistrations.map(x=>'<tr><td>'+x.line+'</td><td>'+addr('/Input_Channels/'+x.input+'/Channel_Input/post_meter')+'</td><td>'+x.slot+'</td><td>'+x.flag+'</td></tr>').join('')
+function decode(){let t=v('raw').trim().replace(/^\/Meters\/values\s*/,'').split(/\s+/).map(Number),lines=[];for(let i=0;i<t.length;i+=2){let k=t[i],x=t[i+1];lines.push(Number.isInteger(k)&&k>=0&&k<256&&Number.isFinite(x)?'Slot '+k+'   →   raw '+x:'Invalid or incomplete pair '+(i/2+1))}$('decoded').textContent=lines.join('\n')}
+$('reset').onclick=()=>{$('raw').value='/Meters/values '+D.meterSample.join(' ');decode()};$('reset').click()
+$('links').innerHTML='<a href="'+D.source+'">Companion</a>'+['src/model/parameter.rs','src/model/channel.rs','src/osc/ipad_encode.rs','src/osc/ipad_parse.rs','src/osc/ipad_client.rs','src/console/ipad_handshake.rs','src/console/ipad_connection.rs','src/console/console_tx.rs','Documentation/iPad_handshake.txt','Documentation/iPad_commands.png','Documentation/OSC_FIELD_NOTES.md','Documentation/DiGiCo S OSC Commandset_OSCpaths.csv'].map(x=>'<a href="'+D.hijack+x+'">'+x.split('/').pop()+'</a>').join(' ')
+$('licenses').textContent=D.license+'\n'+D.licenseHiJack;$('checks').textContent=Object.entries(D.traceCheck).map(([k,v])=>v+'   '+k).join('\n')
+document.oninput=e=>e.target.id==='raw'?decode():e.target.id==='filter'?events():draw()
+document.onclick=async e=>{let b=e.target,a=b.dataset.copy;if(!a)return;let old=b.textContent;try{await navigator.clipboard.writeText(a);b.textContent='Copied';setTimeout(()=>b.textContent=old,1000)}catch{prompt('Copy address',a)}}
+draw();events()
+</script></html>
