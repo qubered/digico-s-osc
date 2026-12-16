@@ -2,9 +2,9 @@
 
 A searchable reference for the S21 and S31 general-purpose OSC and iPad interfaces. It combines two independent implementations and an S21 session transcript. The explorer runs offline and sends no console traffic.
 
-**Documentation site** · [GitHub Pages reference](https://qubered.github.io/digico-s-osc/) · [Build and test locally](website/README.md)
+**[Read the live documentation](https://qubered.github.io/digico-s-osc/)** · [Search OSC and iPad routes](https://qubered.github.io/digico-s-osc/reference/) · [Build and test locally](website/README.md)
 
-**Start here.** Clone or download this repository, then open [maps/S-Series-v2.html](maps/S-Series-v2.html) locally in a browser. Choose a channel family and strip, then copy a parameter address or its iPad query. GitHub's file viewer shows the HTML source.
+**Offline access.** Clone or download this repository, then open [maps/S-Series-v2.html](maps/S-Series-v2.html) locally in a browser. Choose a channel family and strip, then copy a parameter address or its iPad query. GitHub's file viewer shows the HTML source.
 
 | Resource | What it covers |
 | --- | --- |

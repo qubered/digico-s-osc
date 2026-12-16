@@ -15,7 +15,7 @@ npm test
 npm run serve
 ```
 
-The build writes static assets to build/. The public site is [on GitHub Pages](https://qubered.github.io/digico-s-osc/). Docusaurus serves it under /digico-s-osc/. The Pages workflow runs after changes to the site, maps, licences or workflow on main. It builds and tests before uploading only website/build. No bridge or backend is deployed. The source repository remains private.
+The build writes static assets to build/. The public site is [on GitHub Pages](https://qubered.github.io/digico-s-osc/). Docusaurus serves it under /digico-s-osc/. The Pages workflow runs after changes to the site, maps, licences or workflow on main. It builds and tests before uploading only website/build. No bridge or backend is deployed.
 
 ## Updating the reference
 
