@@ -2,3 +2,5 @@
 *.html text eol=lf
 *.json text eol=lf
 *.sh text eol=lf
+research/sources/** -text linguist-vendored
+research/catalogue/** linguist-generated

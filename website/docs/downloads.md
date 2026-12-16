@@ -30,4 +30,4 @@ Within a row, `gp_id` joins to `parameters[].id`. Missing routes are empty strin
 
 ## Source and licences
 
-[Companion notice](/files/Companion-MIT.txt) · [HiJack notice](/files/S21_HiJack-MIT.txt) · [Evidence and revisions](/docs/testing/)
+[Research archive](https://github.com/qubered/digico-s-osc/tree/main/research) · [Companion notice](/files/Companion-MIT.txt) · [HiJack notice](/files/S21_HiJack-MIT.txt) · [Evidence and revisions](/docs/testing/)

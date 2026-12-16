@@ -58,7 +58,7 @@ for i,q in enumerate(queries):
 for a,t in [('Snapshots/Current_Snapshot','integer index'),('Console/Name','string, model and serial split at first space'),('Console/Session/Filename','optional string'),('Console/Multis','integer'),('Console/Aux_Outputs/types','per slot, 1 aux or 0 group')]+[('Console/'+x+'/modes','per slot, 1 mono or 2 stereo') for x in prefix[:3]]+[('Console/'+x,'count') for x in prefix+['Talkback_Outputs']]:
  flow('02 Replies','RX','/'+a,t,'Collect for 5 s. Counts may arrive together after /Console/Channels/?.')
 flow('03 Layout','TX','/Layout/Layout/Banks/?','none','After configuration window')
-flow('04 Banks','RX','/Layout/Layout/Banks','side, bank number, label, two unknown fields, repeated family and index or 0 for empty','Collect for another 5 s. Accept late config. Captured 10 banks with 10 positions each.')
+flow('04 Banks','RX','/Layout/Layout/Banks','side, bank number, label, two unknown fields, repeated family and index or 0 for empty','Collect for another 5 s. Accept late config. Ten bank records. Preserve variable-length tails. Right bank 5 has nine trailing zeros in the transcript.')
 flow('05 Clear','TX','/Meters/clear','none','Best effort. A completed timer alone does not confirm connectivity.')
 flow('06 Feedback','TX','/{family}/{n}/{suffix}/?','none','Generic Pad query. Captured app polls faders then visible strip controls. Direct handshake ends after clear.')
 flow('06 Feedback','RX','/{family}/{n}/{suffix}','first typed value','Same address without /?. Snapshot changes and runtime config are separate events.')

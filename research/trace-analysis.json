@@ -1,0 +1,1515 @@
+{
+  "scope": "Decoded text only. Windows describe this file, not protocol barriers or timings.",
+  "directions": {
+    "iPad": 207,
+    "S21": 237
+  },
+  "phases": {
+    "initial": {
+      "lines": [
+        1,
+        37
+      ],
+      "client": 12,
+      "desk": 19
+    },
+    "banks_and_clear": {
+      "lines": [
+        38,
+        52
+      ],
+      "client": 2,
+      "desk": 10
+    },
+    "fader_reads": {
+      "lines": [
+        53,
+        135
+      ],
+      "client": 83,
+      "desk": 0
+    },
+    "fader_reports": {
+      "lines": [
+        136,
+        245
+      ],
+      "client": 0,
+      "desk": 108
+    },
+    "visible_reads": {
+      "lines": [
+        246,
+        335
+      ],
+      "client": 90,
+      "desk": 0
+    },
+    "visible_reports": {
+      "lines": [
+        336,
+        427
+      ],
+      "client": 0,
+      "desk": 90
+    },
+    "registrations": {
+      "lines": [
+        428,
+        437
+      ],
+      "client": 10,
+      "desk": 0
+    },
+    "membership": {
+      "lines": [
+        438,
+        458
+      ],
+      "client": 10,
+      "desk": 10
+    }
+  },
+  "banks": [
+    {
+      "line": 40,
+      "side": "Left",
+      "bank": 1,
+      "label": "L",
+      "unknown": [
+        "0",
+        "0"
+      ],
+      "slots": [
+        [
+          "Input_Channels",
+          1
+        ],
+        [
+          "Input_Channels",
+          2
+        ],
+        [
+          "Input_Channels",
+          3
+        ],
+        [
+          "Input_Channels",
+          4
+        ],
+        [
+          "Input_Channels",
+          5
+        ],
+        [
+          "Input_Channels",
+          6
+        ],
+        [
+          "Input_Channels",
+          7
+        ],
+        [
+          "Input_Channels",
+          8
+        ],
+        [
+          "Input_Channels",
+          9
+        ],
+        [
+          "Input_Channels",
+          10
+        ]
+      ]
+    },
+    {
+      "line": 41,
+      "side": "Right",
+      "bank": 1,
+      "label": "R",
+      "unknown": [
+        "0",
+        "0"
+      ],
+      "slots": [
+        [
+          "Input_Channels",
+          11
+        ],
+        [
+          "Input_Channels",
+          12
+        ],
+        [
+          "Input_Channels",
+          13
+        ],
+        [
+          "Input_Channels",
+          14
+        ],
+        [
+          "Input_Channels",
+          15
+        ],
+        [
+          "Input_Channels",
+          16
+        ],
+        [
+          "Input_Channels",
+          17
+        ],
+        [
+          "Input_Channels",
+          18
+        ],
+        [
+          "Input_Channels",
+          19
+        ],
+        [
+          "Input_Channels",
+          20
+        ]
+      ]
+    },
+    {
+      "line": 42,
+      "side": "Left",
+      "bank": 2,
+      "label": "L",
+      "unknown": [
+        "0",
+        "1"
+      ],
+      "slots": [
+        [
+          "Input_Channels",
+          21
+        ],
+        [
+          "Input_Channels",
+          22
+        ],
+        [
+          "Input_Channels",
+          23
+        ],
+        [
+          "Input_Channels",
+          24
+        ],
+        [
+          "Input_Channels",
+          25
+        ],
+        [
+          "Input_Channels",
+          26
+        ],
+        [
+          "Input_Channels",
+          27
+        ],
+        [
+          "Input_Channels",
+          28
+        ],
+        [
+          "Input_Channels",
+          29
+        ],
+        [
+          "Input_Channels",
+          30
+        ]
+      ]
+    },
+    {
+      "line": 43,
+      "side": "Right",
+      "bank": 2,
+      "label": "R",
+      "unknown": [
+        "0",
+        "1"
+      ],
+      "slots": [
+        [
+          "Input_Channels",
+          31
+        ],
+        [
+          "Input_Channels",
+          32
+        ],
+        [
+          "Input_Channels",
+          33
+        ],
+        [
+          "Input_Channels",
+          34
+        ],
+        [
+          "Input_Channels",
+          35
+        ],
+        [
+          "Input_Channels",
+          36
+        ],
+        [
+          "Input_Channels",
+          37
+        ],
+        [
+          "Input_Channels",
+          38
+        ],
+        [
+          "Input_Channels",
+          39
+        ],
+        [
+          "Input_Channels",
+          40
+        ]
+      ]
+    },
+    {
+      "line": 44,
+      "side": "Left",
+      "bank": 3,
+      "label": "L",
+      "unknown": [
+        "0",
+        "2"
+      ],
+      "slots": [
+        [
+          "Input_Channels",
+          41
+        ],
+        [
+          "Input_Channels",
+          42
+        ],
+        [
+          "Input_Channels",
+          43
+        ],
+        [
+          "Input_Channels",
+          44
+        ],
+        [
+          "Input_Channels",
+          45
+        ],
+        [
+          "Input_Channels",
+          46
+        ],
+        [
+          "Input_Channels",
+          47
+        ],
+        [
+          "Input_Channels",
+          48
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "line": 45,
+      "side": "Right",
+      "bank": 3,
+      "label": "R",
+      "unknown": [
+        "0",
+        "2"
+      ],
+      "slots": [
+        [
+          "Aux_Outputs",
+          1
+        ],
+        [
+          "Aux_Outputs",
+          2
+        ],
+        [
+          "Aux_Outputs",
+          3
+        ],
+        [
+          "Aux_Outputs",
+          4
+        ],
+        [
+          "Aux_Outputs",
+          5
+        ],
+        [
+          "Aux_Outputs",
+          6
+        ],
+        [
+          "Aux_Outputs",
+          7
+        ],
+        [
+          "Aux_Outputs",
+          8
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "line": 46,
+      "side": "Left",
+      "bank": 4,
+      "label": "L",
+      "unknown": [
+        "0",
+        "3"
+      ],
+      "slots": [
+        [
+          "Group_Outputs",
+          9
+        ],
+        [
+          "Group_Outputs",
+          10
+        ],
+        [
+          "Group_Outputs",
+          11
+        ],
+        [
+          "Group_Outputs",
+          12
+        ],
+        [
+          "Group_Outputs",
+          13
+        ],
+        [
+          "Group_Outputs",
+          14
+        ],
+        [
+          "Group_Outputs",
+          15
+        ],
+        [
+          "Group_Outputs",
+          16
+        ],
+        null,
+        [
+          "Group_Outputs",
+          17
+        ]
+      ]
+    },
+    {
+      "line": 47,
+      "side": "Right",
+      "bank": 4,
+      "label": "R",
+      "unknown": [
+        "0",
+        "3"
+      ],
+      "slots": [
+        [
+          "Matrix_Outputs",
+          1
+        ],
+        [
+          "Matrix_Outputs",
+          2
+        ],
+        [
+          "Matrix_Outputs",
+          3
+        ],
+        [
+          "Matrix_Outputs",
+          4
+        ],
+        [
+          "Matrix_Outputs",
+          5
+        ],
+        [
+          "Matrix_Outputs",
+          6
+        ],
+        [
+          "Matrix_Outputs",
+          7
+        ],
+        [
+          "Matrix_Outputs",
+          8
+        ],
+        [
+          "Solo_Outputs",
+          1
+        ],
+        [
+          "Solo_Outputs",
+          2
+        ]
+      ]
+    },
+    {
+      "line": 48,
+      "side": "Left",
+      "bank": 5,
+      "label": "L",
+      "unknown": [
+        "0",
+        "4"
+      ],
+      "slots": [
+        [
+          "Control_Groups",
+          0
+        ],
+        [
+          "Control_Groups",
+          1
+        ],
+        [
+          "Control_Groups",
+          2
+        ],
+        [
+          "Control_Groups",
+          3
+        ],
+        [
+          "Control_Groups",
+          4
+        ],
+        [
+          "Control_Groups",
+          5
+        ],
+        [
+          "Control_Groups",
+          6
+        ],
+        [
+          "Control_Groups",
+          7
+        ],
+        [
+          "Control_Groups",
+          8
+        ],
+        [
+          "Control_Groups",
+          9
+        ]
+      ]
+    },
+    {
+      "line": 49,
+      "side": "Right",
+      "bank": 5,
+      "label": "R",
+      "unknown": [
+        "0",
+        "4"
+      ],
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "fader_paths": {
+    "/Input_Channels/1/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        53
+      ],
+      "report_lines": [
+        150,
+        209
+      ]
+    },
+    "/Input_Channels/2/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        54
+      ],
+      "report_lines": [
+        156,
+        226
+      ]
+    },
+    "/Input_Channels/3/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        55
+      ],
+      "report_lines": [
+        161,
+        244
+      ]
+    },
+    "/Input_Channels/4/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        56
+      ],
+      "report_lines": [
+        141,
+        176
+      ]
+    },
+    "/Input_Channels/5/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        57
+      ],
+      "report_lines": [
+        146,
+        195
+      ]
+    },
+    "/Input_Channels/6/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        58
+      ],
+      "report_lines": [
+        151,
+        212
+      ]
+    },
+    "/Input_Channels/7/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        59
+      ],
+      "report_lines": [
+        157,
+        230
+      ]
+    },
+    "/Input_Channels/8/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        60
+      ],
+      "report_lines": [
+        138,
+        165
+      ]
+    },
+    "/Input_Channels/9/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        61
+      ],
+      "report_lines": [
+        143,
+        181
+      ]
+    },
+    "/Input_Channels/10/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        62
+      ],
+      "report_lines": [
+        137,
+        163
+      ]
+    },
+    "/Input_Channels/11/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        63
+      ],
+      "report_lines": [
+        142,
+        178
+      ]
+    },
+    "/Input_Channels/12/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        64
+      ],
+      "report_lines": [
+        198
+      ]
+    },
+    "/Input_Channels/13/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        65
+      ],
+      "report_lines": [
+        153,
+        215
+      ]
+    },
+    "/Input_Channels/14/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        66
+      ],
+      "report_lines": [
+        159,
+        234
+      ]
+    },
+    "/Input_Channels/15/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        67
+      ],
+      "report_lines": [
+        140,
+        168
+      ]
+    },
+    "/Input_Channels/16/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        68
+      ],
+      "report_lines": [
+        145,
+        184
+      ]
+    },
+    "/Input_Channels/17/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        69
+      ],
+      "report_lines": [
+        149,
+        203
+      ]
+    },
+    "/Input_Channels/18/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        70
+      ],
+      "report_lines": [
+        155,
+        220
+      ]
+    },
+    "/Input_Channels/19/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        71
+      ],
+      "report_lines": [
+        160,
+        239
+      ]
+    },
+    "/Input_Channels/20/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        72
+      ],
+      "report_lines": [
+        147,
+        197
+      ]
+    },
+    "/Input_Channels/21/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        73
+      ],
+      "report_lines": [
+        152,
+        214
+      ]
+    },
+    "/Input_Channels/22/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        74
+      ],
+      "report_lines": [
+        158,
+        233
+      ]
+    },
+    "/Input_Channels/23/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        75
+      ],
+      "report_lines": [
+        139,
+        167
+      ]
+    },
+    "/Input_Channels/24/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        76
+      ],
+      "report_lines": [
+        144,
+        183
+      ]
+    },
+    "/Input_Channels/25/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        77
+      ],
+      "report_lines": [
+        148,
+        202
+      ]
+    },
+    "/Input_Channels/26/fader": {
+      "queries": 1,
+      "reports": 2,
+      "query_lines": [
+        78
+      ],
+      "report_lines": [
+        154,
+        219
+      ]
+    },
+    "/Input_Channels/27/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        79
+      ],
+      "report_lines": [
+        238
+      ]
+    },
+    "/Input_Channels/28/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        80
+      ],
+      "report_lines": [
+        173
+      ]
+    },
+    "/Input_Channels/29/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        81
+      ],
+      "report_lines": [
+        190
+      ]
+    },
+    "/Input_Channels/30/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        82
+      ],
+      "report_lines": [
+        232
+      ]
+    },
+    "/Input_Channels/31/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        83
+      ],
+      "report_lines": [
+        166
+      ]
+    },
+    "/Input_Channels/32/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        84
+      ],
+      "report_lines": [
+        182
+      ]
+    },
+    "/Input_Channels/33/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        85
+      ],
+      "report_lines": [
+        201
+      ]
+    },
+    "/Input_Channels/34/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        86
+      ],
+      "report_lines": [
+        218
+      ]
+    },
+    "/Input_Channels/35/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        87
+      ],
+      "report_lines": [
+        237
+      ]
+    },
+    "/Input_Channels/36/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        88
+      ],
+      "report_lines": [
+        171
+      ]
+    },
+    "/Input_Channels/37/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        89
+      ],
+      "report_lines": [
+        187
+      ]
+    },
+    "/Input_Channels/38/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        90
+      ],
+      "report_lines": [
+        205
+      ]
+    },
+    "/Input_Channels/39/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        91
+      ],
+      "report_lines": [
+        222
+      ]
+    },
+    "/Input_Channels/40/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        92
+      ],
+      "report_lines": [
+        180
+      ]
+    },
+    "/Input_Channels/41/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        93
+      ],
+      "report_lines": [
+        200
+      ]
+    },
+    "/Input_Channels/42/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        94
+      ],
+      "report_lines": [
+        217
+      ]
+    },
+    "/Input_Channels/43/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        95
+      ],
+      "report_lines": [
+        236
+      ]
+    },
+    "/Input_Channels/44/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        96
+      ],
+      "report_lines": [
+        170
+      ]
+    },
+    "/Input_Channels/45/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        97
+      ],
+      "report_lines": [
+        186
+      ]
+    },
+    "/Input_Channels/46/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        98
+      ],
+      "report_lines": [
+        204
+      ]
+    },
+    "/Input_Channels/47/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        99
+      ],
+      "report_lines": [
+        221
+      ]
+    },
+    "/Input_Channels/48/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        100
+      ],
+      "report_lines": [
+        240
+      ]
+    },
+    "/Aux_Outputs/1/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        101
+      ],
+      "report_lines": [
+        193
+      ]
+    },
+    "/Aux_Outputs/2/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        102
+      ],
+      "report_lines": [
+        210
+      ]
+    },
+    "/Aux_Outputs/3/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        103
+      ],
+      "report_lines": [
+        227
+      ]
+    },
+    "/Aux_Outputs/4/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        104
+      ],
+      "report_lines": [
+        162
+      ]
+    },
+    "/Aux_Outputs/5/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        105
+      ],
+      "report_lines": [
+        177
+      ]
+    },
+    "/Aux_Outputs/6/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        106
+      ],
+      "report_lines": [
+        196
+      ]
+    },
+    "/Aux_Outputs/7/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        107
+      ],
+      "report_lines": [
+        213
+      ]
+    },
+    "/Aux_Outputs/8/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        108
+      ],
+      "report_lines": [
+        231
+      ]
+    },
+    "/Group_Outputs/9/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        109
+      ],
+      "report_lines": [
+        188
+      ]
+    },
+    "/Group_Outputs/10/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        110
+      ],
+      "report_lines": [
+        192
+      ]
+    },
+    "/Group_Outputs/11/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        111
+      ],
+      "report_lines": [
+        208
+      ]
+    },
+    "/Group_Outputs/12/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        112
+      ],
+      "report_lines": [
+        225
+      ]
+    },
+    "/Group_Outputs/13/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        113
+      ],
+      "report_lines": [
+        243
+      ]
+    },
+    "/Group_Outputs/14/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        114
+      ],
+      "report_lines": [
+        175
+      ]
+    },
+    "/Group_Outputs/15/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        115
+      ],
+      "report_lines": [
+        194
+      ]
+    },
+    "/Group_Outputs/16/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        116
+      ],
+      "report_lines": [
+        211
+      ]
+    },
+    "/Group_Outputs/17/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        117
+      ],
+      "report_lines": [
+        228
+      ]
+    },
+    "/Matrix_Outputs/1/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        118
+      ],
+      "report_lines": [
+        229
+      ]
+    },
+    "/Matrix_Outputs/2/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        119
+      ],
+      "report_lines": [
+        164
+      ]
+    },
+    "/Matrix_Outputs/3/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        120
+      ],
+      "report_lines": [
+        179
+      ]
+    },
+    "/Matrix_Outputs/4/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        121
+      ],
+      "report_lines": [
+        199
+      ]
+    },
+    "/Matrix_Outputs/5/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        122
+      ],
+      "report_lines": [
+        216
+      ]
+    },
+    "/Matrix_Outputs/6/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        123
+      ],
+      "report_lines": [
+        235
+      ]
+    },
+    "/Matrix_Outputs/7/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        124
+      ],
+      "report_lines": [
+        169
+      ]
+    },
+    "/Matrix_Outputs/8/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        125
+      ],
+      "report_lines": [
+        185
+      ]
+    },
+    "/Control_Groups/0/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        126
+      ],
+      "report_lines": [
+        172
+      ]
+    },
+    "/Control_Groups/1/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        127
+      ],
+      "report_lines": [
+        189
+      ]
+    },
+    "/Control_Groups/2/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        128
+      ],
+      "report_lines": [
+        206
+      ]
+    },
+    "/Control_Groups/3/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        129
+      ],
+      "report_lines": [
+        223
+      ]
+    },
+    "/Control_Groups/4/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        130
+      ],
+      "report_lines": [
+        241
+      ]
+    },
+    "/Control_Groups/5/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        131
+      ],
+      "report_lines": [
+        174
+      ]
+    },
+    "/Control_Groups/6/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        132
+      ],
+      "report_lines": [
+        191
+      ]
+    },
+    "/Control_Groups/8/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        133
+      ],
+      "report_lines": [
+        224
+      ]
+    },
+    "/Control_Groups/7/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        134
+      ],
+      "report_lines": [
+        207
+      ]
+    },
+    "/Control_Groups/9/fader": {
+      "queries": 1,
+      "reports": 1,
+      "query_lines": [
+        135
+      ],
+      "report_lines": [
+        242
+      ]
+    }
+  },
+  "meter_values": [
+    {
+      "line": 22,
+      "raw": [
+        "0",
+        "127",
+        "1",
+        "127",
+        "2",
+        "127",
+        "3",
+        "127",
+        "4",
+        "127",
+        "5",
+        "127",
+        "6",
+        "127",
+        "7",
+        "127",
+        "8",
+        "127",
+        "9",
+        "127"
+      ]
+    }
+  ],
+  "registrations": [
+    {
+      "line": 428,
+      "path": "/Input_Channels/1/Channel_Input/post_meter",
+      "args": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "line": 429,
+      "path": "/Input_Channels/2/Channel_Input/post_meter",
+      "args": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "line": 430,
+      "path": "/Input_Channels/3/Channel_Input/post_meter",
+      "args": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "line": 431,
+      "path": "/Input_Channels/4/Channel_Input/post_meter",
+      "args": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "line": 432,
+      "path": "/Input_Channels/5/Channel_Input/post_meter",
+      "args": [
+        "4",
+        "1"
+      ]
+    },
+    {
+      "line": 433,
+      "path": "/Input_Channels/6/Channel_Input/post_meter",
+      "args": [
+        "5",
+        "1"
+      ]
+    },
+    {
+      "line": 434,
+      "path": "/Input_Channels/7/Channel_Input/post_meter",
+      "args": [
+        "6",
+        "1"
+      ]
+    },
+    {
+      "line": 435,
+      "path": "/Input_Channels/8/Channel_Input/post_meter",
+      "args": [
+        "7",
+        "1"
+      ]
+    },
+    {
+      "line": 436,
+      "path": "/Input_Channels/9/Channel_Input/post_meter",
+      "args": [
+        "8",
+        "1"
+      ]
+    },
+    {
+      "line": 437,
+      "path": "/Input_Channels/10/Channel_Input/post_meter",
+      "args": [
+        "10",
+        "1"
+      ]
+    }
+  ]
+}

@@ -12,7 +12,7 @@ Start with a single known input on a test session. You need the desk IP, the con
 | Follow snapshots | Pad current snapshot plus GP reports | Separate observation from recall |
 | Investigate meters | Pad | The transcript records registrations and one raw frame |
 
-The two surfaces have separate controller settings. The iPad protocol uses OSC messages with different names and conventions. SD and Quantum command sets are outside this guide.
+The two surfaces have separate controller settings. The console can enable one iPad controller at a time. GP and Pad can coexist when the console receive ports are different. See [multiple clients and shared state](/docs/multi-client/) for the evidence and limits. The iPad protocol uses OSC messages with different names and conventions. SD and Quantum command sets are outside this guide.
 
 ## First GP read
 

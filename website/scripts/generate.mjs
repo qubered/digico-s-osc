@@ -6,7 +6,7 @@ const write=fs.writeFileSync
 for(const dir of ['docs/routes','docs/session','static/files']){fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true})}
 for(let file of fs.readdirSync('../maps'))fs.copyFileSync('../maps/'+file,'static/files/'+file)
 for(let file of fs.readdirSync('../licenses'))fs.copyFileSync('../licenses/'+file,'static/files/'+file)
-const guides=['start','wire','addressing','feedback','meters','examples','testing','downloads']
+const guides=['start','wire','addressing','feedback','meters','multi-client','examples','testing','downloads']
 const groups={},routes=[],sessions=[]
 const label={InsertAEnabled:'Insert A enable',InsertBEnabled:'Insert B enable',CgLevel:'CG level membership',CgMute:'CG mute membership',GeqBandGain:'Graphic EQ band gain',GeqEnabled:'Graphic EQ enable',Dyn1MultibandDeesser:'Dyn 1 multiband / de-esser',Dyn2KeySolo:'Dyn 2 key solo',EqBandCurve:'EQ band curve',EqBandDynOverUnder:'Dynamic EQ over / under',MasterBusOn:'Master assignment',GroupSendOn:'Group assignment',MainAltIn:'Main / alternate input',AnalogGain:'Analogue gain',Phantom:'Phantom power',Dyn1CrossoverHigh:'Dyn 1 HP crossover',Dyn1CrossoverLow:'Dyn 1 LP crossover'}
 const code=x=>'`'+x+'`',block=x=>'\n```text\n'+x+'\n```\n'

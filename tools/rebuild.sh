@@ -12,8 +12,14 @@ fetch_source() {
   git -C "$1" checkout -q --detach FETCH_HEAD
   test "$(git -C "$1" rev-parse HEAD)" = "$3"
 }
-fetch_source repo WillieDaWonka/companion-module-digico-s 88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d
-fetch_source hijack pob31/S21_HiJack ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e
+python3 "$root/tools/archive_sources.py"
+if [[ "${UPSTREAM:-0}" == 1 ]]; then
+  fetch_source repo WillieDaWonka/companion-module-digico-s 88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d
+  fetch_source hijack pob31/S21_HiJack ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e
+else
+  cp -R "$root/research/sources/repo" "$root/research/sources/hijack" .
+  printf '%s\n' '{"type":"module"}' > repo/package.json
+fi
 (cd repo && node ../build.mjs)
 (cd hijack && python3 ../merge.py)
 python3 "$root/tools/verify.py" "$temp/outputs"

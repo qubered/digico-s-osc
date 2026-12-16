@@ -1,0 +1,330 @@
+//! Shared console write path.
+//!
+//! Sending a parameter to the desk is a two-protocol affair: GP OSC covers
+//! the documented command set, and anything GP OSC can't express (analog
+//! gain, phantom, GEQ, …) falls back to the reverse-engineered iPad
+//! protocol. Every engine routes writes through [`ConsoleTx`] rather than
+//! re-implementing the fallback — this is the single place where dialect
+//! routing lives, and the seam where Pad-only console families (SD/Quantum)
+//! plug in later.
+
+use std::collections::HashMap;
+use std::sync::Arc;
+use std::time::{Duration, Instant};
+
+use crate::model::family::{ConsoleProfile, ConsoleSurface, PadWire};
+use crate::model::parameter::{ParameterAddress, ParameterValue};
+use crate::osc::client::OscSender;
+use crate::osc::encode;
+use crate::osc::ipad_client::IpadSender;
+use crate::osc::ipad_encode;
+use tracing::{debug, warn};
+
+/// How long a sent value counts as "ours" when its echo comes back.
+/// Comfortably above a LAN round-trip; short enough that an operator
+/// re-touching the same parameter isn't mistaken for an echo for long.
+const SENT_LOG_WINDOW: Duration = Duration::from_millis(500);
+
+/// Float tolerance when matching an echo against the sent value (the desk
+/// may re-quantize floats). Matches the sidecar's echo tolerance.
+const SENT_LOG_TOLERANCE: f32 = 0.01;
+
+/// Shared log of recently-sent parameter values.
+///
+/// The iPad/Pad link echoes every write back at us (GP OSC does not). The
+/// inbound side-effect chain (`console::inbound`) consults this log so an
+/// echo of our own engine write is not mistaken for an operator move and
+/// re-propagated through gangs / pan link / the automation-override
+/// registry. Every [`ConsoleTx`] that shares this handle records into it on
+/// each successful send.
+#[derive(Clone, Default)]
+pub struct SentLog {
+    inner: Arc<std::sync::Mutex<SentLogInner>>,
+}
+
+#[derive(Default)]
+struct SentLogInner {
+    map: HashMap<ParameterAddress, (ParameterValue, Instant)>,
+    /// When the map was last swept. Sweeping is rate-limited rather than run
+    /// per send — see [`SentLog::note_sent`].
+    last_prune: Option<Instant>,
+}
+
+impl SentLog {
+    pub fn new() -> Self {
+        Self::default()
+    }
+
+    /// Record a successful send.
+    ///
+    /// Expired entries are swept at most once per [`SENT_LOG_WINDOW`], not on
+    /// every send. Sweeping is only about bounding memory — [`Self::is_echo`]
+    /// re-checks each entry's age, so a stale entry can never produce a false
+    /// echo match. Sweeping per send made this O(n) on the outbound hot path,
+    /// which a full-scope recall (~11k parameters, sent unpaced) turned into
+    /// quadratic work: measurably ~250 ms of added CPU, worse on the ARM
+    /// single-board targets headless mode is built for.
+    pub fn note_sent(&self, addr: &ParameterAddress, value: &ParameterValue) {
+        let now = Instant::now();
+        let mut inner = self.inner.lock().unwrap();
+        let due = inner
+            .last_prune
+            .is_none_or(|at| now.duration_since(at) >= SENT_LOG_WINDOW);
+        if due {
+            inner
+                .map
+                .retain(|_, (_, at)| now.duration_since(*at) < SENT_LOG_WINDOW);
+            inner.last_prune = Some(now);
+        }
+        inner.map.insert(addr.clone(), (value.clone(), now));
+    }
+
+    /// True if `value` matches a recently-sent value for `addr` — i.e. this
+    /// inbound message is (almost certainly) the console echoing our own
+    /// write back. The entry is kept until it expires: the same echo can be
+    /// observed more than once (e.g. Mode 3 sees both proxy directions).
+    pub fn is_echo(&self, addr: &ParameterAddress, value: &ParameterValue) -> bool {
+        let now = Instant::now();
+        let inner = self.inner.lock().unwrap();
+        match inner.map.get(addr) {
+            Some((sent, at)) if now.duration_since(*at) < SENT_LOG_WINDOW => {
+                values_match(sent, value)
+            }
+            _ => false,
+        }
+    }
+
+    /// Number of retained entries. Test-only visibility into the sweep.
+    #[cfg(test)]
+    fn len(&self) -> usize {
+        self.inner.lock().unwrap().map.len()
+    }
+}
+
+fn values_match(a: &ParameterValue, b: &ParameterValue) -> bool {
+    match (a, b) {
+        (ParameterValue::Float(x), ParameterValue::Float(y)) => (x - y).abs() <= SENT_LOG_TOLERANCE,
+        _ => a == b,
+    }
+}
+
+/// What happened to one parameter write. Engines that keep their own
+/// bookkeeping (the snapshot engine's sent/skipped counters) match on this;
+/// engines that just want a log line use [`ConsoleTx::send_parameter_logged`].
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum SendOutcome {
+    /// Encoded as GP OSC and handed to the socket.
+    SentGp,
+    /// GP OSC can't express it; encoded via the iPad protocol and handed
+    /// to the socket.
+    SentPad,
+    /// GP OSC encoded it but the socket send failed.
+    GpSendFailed,
+    /// The iPad dialect encoded it but the socket send failed.
+    PadSendFailed,
+    /// iPad-only parameter and no iPad sender is wired (Mode 1).
+    NoPadSender,
+    /// Neither dialect can encode this parameter.
+    NoEncoding,
+    /// The value was NaN or infinite, so nothing was sent. The parsers drop
+    /// these at the edge; this is the backstop for any that slip past
+    /// (audit H3).
+    NonFinite,
+}
+
+impl SendOutcome {
+    /// True if the message was handed to a sender successfully.
+    pub fn is_sent(self) -> bool {
+        matches!(self, SendOutcome::SentGp | SendOutcome::SentPad)
+    }
+}
+
+/// One handle owning both console senders. Clone-cheap (both senders are
+/// `Arc`-backed), so spawned tasks (timed recalls, fades) take a clone.
+#[derive(Clone)]
+pub struct ConsoleTx {
+    /// The S-series GP OSC sender. `None` on consoles that have no such
+    /// dialect at all — SD and Quantum, where every write goes out on a Pad
+    /// surface and no GP socket is even bound.
+    gp: Option<OscSender>,
+    pad: Option<IpadSender>,
+    /// Shared echo log — see [`SentLog`]. `None` until wired (tests, or a
+    /// GP-only session where no echoes exist).
+    sent_log: Option<SentLog>,
+    /// The connected console's profile, supplying the surface and wire quirks
+    /// used to encode. Defaults to the S-series profile so an unwired handle
+    /// behaves exactly as before.
+    profile: Arc<ConsoleProfile>,
+}
+
+impl ConsoleTx {
+    /// GP OSC only — the iPad sender is wired in later (Mode 2/3) via
+    /// [`ConsoleTx::set_pad_sender`].
+    pub fn new(gp: OscSender) -> Self {
+        Self {
+            gp: Some(gp),
+            pad: None,
+            sent_log: None,
+            profile: Arc::new(ConsoleProfile::default()),
+        }
+    }
+
+    pub fn with_pad(gp: OscSender, pad: Option<IpadSender>) -> Self {
+        Self {
+            gp: Some(gp),
+            pad,
+            sent_log: None,
+            profile: Arc::new(ConsoleProfile::default()),
+        }
+    }
+
+    /// A console reached only over a Pad surface, with no GP OSC link — an SD
+    /// or Quantum desk. The profile is required here rather than defaulted,
+    /// because it is what tells the write path which surface to speak.
+    pub fn pad_only(pad: IpadSender, profile: Arc<ConsoleProfile>) -> Self {
+        Self {
+            gp: None,
+            pad: Some(pad),
+            sent_log: None,
+            profile,
+        }
+    }
+
+    /// Wire (or unwire) the iPad-protocol sender.
+    pub fn set_pad_sender(&mut self, pad: Option<IpadSender>) {
+        self.pad = pad;
+    }
+
+    /// Attach the shared sent-value log so this handle's writes can be
+    /// recognized when the console echoes them back (see [`SentLog`]).
+    pub fn set_sent_log(&mut self, log: SentLog) {
+        self.sent_log = Some(log);
+    }
+
+    /// Point this handle at the connected console's profile, so writes use
+    /// that family's Pad wire quirks.
+    pub fn set_profile(&mut self, profile: Arc<ConsoleProfile>) {
+        self.profile = profile;
+    }
+
+    /// The profile currently in force.
+    pub fn profile(&self) -> &ConsoleProfile {
+        &self.profile
+    }
+
+    /// Whether an iPad-protocol sender is wired (Mode 2/3).
+    pub fn has_pad(&self) -> bool {
+        self.pad.is_some()
+    }
+
+    /// The GP OSC sender, for system commands (`/console/resend`, snapshot
+    /// fire, ping/pong) that have no typed-parameter form yet. Escape hatch
+    /// until system commands become dialect-mapped.
+    ///
+    /// `None` on a Pad-only console — callers must degrade gracefully rather
+    /// than assume a GP link exists.
+    pub fn gp_sender(&self) -> Option<&OscSender> {
+        self.gp.as_ref()
+    }
+
+    /// Whether the S-series GP OSC dialect is usable on this connection.
+    pub fn has_gp(&self) -> bool {
+        self.gp.is_some() && self.profile.has_surface(ConsoleSurface::SSeriesGp)
+    }
+
+    pub fn pad_sender(&self) -> Option<&IpadSender> {
+        self.pad.as_ref()
+    }
+
+    /// Send a parameter to the console: GP OSC first, iPad protocol as the
+    /// fallback for parameters GP OSC can't encode. No logging — callers
+    /// either match on the outcome or use [`Self::send_parameter_logged`].
+    pub async fn send_parameter(
+        &self,
+        addr: &ParameterAddress,
+        value: &ParameterValue,
+    ) -> SendOutcome {
+        let outcome = self.send_parameter_inner(addr, value).await;
+        if outcome.is_sent() {
+            if let Some(log) = &self.sent_log {
+                log.note_sent(addr, value);
+            }
+        }
+        outcome
+    }
+
+    /// Route one write to the right surface.
+    ///
+    /// On an S-series console GP OSC is tried first and the Pad link picks up
+    /// what GP cannot express (analog gain, phantom, GEQ, …) — the long-
+    /// standing behaviour.
+    ///
+    /// On a Pad-only console (SD/Quantum) the GP branch is skipped entirely.
+    /// It has to be: those consoles have no `/channel/{n}/…` dialect, yet
+    /// nearly every ordinary parameter *encodes* as GP perfectly well, so
+    /// trying GP first would serialize a fader move into a message the desk
+    /// has never heard of and report it as sent. Routing on the profile — not
+    /// on "can GP encode this?" — is what keeps that from happening.
+    async fn send_parameter_inner(
+        &self,
+        addr: &ParameterAddress,
+        value: &ParameterValue,
+    ) -> SendOutcome {
+        if !value.is_finite() {
+            return SendOutcome::NonFinite;
+        }
+        if self.has_gp()
+            && let Some(gp) = &self.gp
+            && let Some((path, args)) =
+                encode::encode_parameter_with_config(addr, value, gp.bus_layout().get().as_deref())
+        {
+            return match gp.send(&path, args).await {
+                Ok(()) => SendOutcome::SentGp,
+                Err(e) => {
+                    debug!(%addr, "GP OSC socket send failed: {e}");
+                    SendOutcome::GpSendFailed
+                }
+            };
+        }
+
+        let Some(pad) = &self.pad else {
+            return SendOutcome::NoPadSender;
+        };
+        let wire = PadWire::new(self.profile.primary_surface(), self.profile.pad_quirks);
+        match ipad_encode::encode_pad_parameter(addr, value, &wire) {
+            Some((path, args)) => match pad.send(&path, args).await {
+                Ok(()) => SendOutcome::SentPad,
+                Err(e) => {
+                    debug!(%addr, "Pad socket send failed: {e}");
+                    SendOutcome::PadSendFailed
+                }
+            },
+            None => SendOutcome::NoEncoding,
+        }
+    }
+
+    /// [`Self::send_parameter`] plus the standard log lines, prefixed with
+    /// `ctx` (the engine name). Returns true if the message was handed to a
+    /// sender successfully.
+    pub async fn send_parameter_logged(
+        &self,
+        ctx: &'static str,
+        addr: &ParameterAddress,
+        value: &ParameterValue,
+    ) -> bool {
+        let outcome = self.send_parameter(addr, value).await;
+        match outcome {
+            SendOutcome::SentGp | SendOutcome::SentPad => {}
+            SendOutcome::GpSendFailed => warn!(%addr, "{ctx}: GP OSC send failed"),
+            SendOutcome::PadSendFailed => warn!(%addr, "{ctx}: iPad send failed"),
+            SendOutcome::NoEncoding => {
+                warn!(%addr, "{ctx}: cannot encode parameter for either protocol")
+            }
+            SendOutcome::NoPadSender => {
+                debug!(%addr, "{ctx}: iPad-only parameter, no iPad sender wired")
+            }
+            SendOutcome::NonFinite => warn!(%addr, %value, "{ctx}: refused a non-finite value"),
+        }
+        outcome.is_sent()
+    }
+}

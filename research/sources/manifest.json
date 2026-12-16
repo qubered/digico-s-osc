@@ -1,0 +1,247 @@
+[
+  {
+    "file": "repo/LICENSE",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/LICENSE",
+    "upstream_sha256": "3ce50b7a7a87133f9e321eed5a65e394224a1e7d01a92f6677ec6ad5d7b46ead",
+    "archived_sha256": "3ce50b7a7a87133f9e321eed5a65e394224a1e7d01a92f6677ec6ad5d7b46ead",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/companion/HELP.md",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/companion/HELP.md",
+    "upstream_sha256": "0137791d592a85111ee008f870530f32a71426f86a04def5e6ea9ffb94b9ca57",
+    "archived_sha256": "0137791d592a85111ee008f870530f32a71426f86a04def5e6ea9ffb94b9ca57",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/constants.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/constants.js",
+    "upstream_sha256": "542e5925fca84230303b00001197cf2d2ae564b30ecc4f47fbf86b566e06fd3a",
+    "archived_sha256": "542e5925fca84230303b00001197cf2d2ae564b30ecc4f47fbf86b566e06fd3a",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/osc-codec.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/osc-codec.js",
+    "upstream_sha256": "b8ff7d632875aa52a2896589e4edc0e09885d44a279db30491434a0a08a603f1",
+    "archived_sha256": "b8ff7d632875aa52a2896589e4edc0e09885d44a279db30491434a0a08a603f1",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/state.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/state.js",
+    "upstream_sha256": "1c48b29759064feadd336936f087f94b4a238fa2a85a5ca56c0bfe83b59468a0",
+    "archived_sha256": "1c48b29759064feadd336936f087f94b4a238fa2a85a5ca56c0bfe83b59468a0",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/values.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/values.js",
+    "upstream_sha256": "aa7fcf10f17bd454624000d1100bd3f83022c7cb70842b877b34b5dd31af4ce9",
+    "archived_sha256": "aa7fcf10f17bd454624000d1100bd3f83022c7cb70842b877b34b5dd31af4ce9",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/config.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/config.js",
+    "upstream_sha256": "a9ba0b6a1cbeb3a83c7bd2694c5f6e9a33361b811fc95432d27f202f080ff199",
+    "archived_sha256": "a9ba0b6a1cbeb3a83c7bd2694c5f6e9a33361b811fc95432d27f202f080ff199",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/connection.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/connection.js",
+    "upstream_sha256": "fbdb0d1e67bdcec7de9024ea4f2936b1c22f93c22681372d6870f8a547264388",
+    "archived_sha256": "fbdb0d1e67bdcec7de9024ea4f2936b1c22f93c22681372d6870f8a547264388",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/main.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/main.js",
+    "upstream_sha256": "d7e3d1bf298c831e087ddaaba157fef377c16ddf61c4f7a09710e87690d59e2d",
+    "archived_sha256": "d7e3d1bf298c831e087ddaaba157fef377c16ddf61c4f7a09710e87690d59e2d",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/actions.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/actions.js",
+    "upstream_sha256": "c8bb642043d3114686294219da35f0ba39108a9dccda19d8f116858646733085",
+    "archived_sha256": "c8bb642043d3114686294219da35f0ba39108a9dccda19d8f116858646733085",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/fields.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/fields.js",
+    "upstream_sha256": "b44418c469b435d2143874f9a16d7f6272619d6c3e5afd0d4bc307e3e42474e4",
+    "archived_sha256": "b44418c469b435d2143874f9a16d7f6272619d6c3e5afd0d4bc307e3e42474e4",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "repo/src/poller.js",
+    "original": "https://github.com/WillieDaWonka/companion-module-digico-s/blob/88e73fb0ecac5ae2c180e32b24c7fc5f09fbd74d/src/poller.js",
+    "upstream_sha256": "47eba786ce3871c998b79400836d95822be0e47e42d26048d013375cc80db81d",
+    "archived_sha256": "47eba786ce3871c998b79400836d95822be0e47e42d26048d013375cc80db81d",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "hijack/LICENSE-MIT",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/LICENSE-MIT",
+    "upstream_sha256": "bbc8397f4b49597cfc8ef00d75692045b3a42df42e8618af1ccd0d22a90ab251",
+    "archived_sha256": "bbc8397f4b49597cfc8ef00d75692045b3a42df42e8618af1ccd0d22a90ab251",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "hijack/Documentation/iPad_handshake.txt",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/Documentation/iPad_handshake.txt",
+    "upstream_sha256": "ea548ec77b46c0dcaf383048f728a9c08d09131c9e1e45feff39a11440b9f617",
+    "archived_sha256": "5d019fc1928128f57dc65c228f3cd1fab9fe7051e8e84ee36640a234db1d547e",
+    "treatment": "serial redacted, original line numbers"
+  },
+  {
+    "file": "hijack/Documentation/DiGiCo S OSC Commandset_OSCpaths.csv",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/Documentation/DiGiCo%20S%20OSC%20Commandset_OSCpaths.csv",
+    "upstream_sha256": "8e71b4b43037f783a03aaff31b09c3baffa3c500caab235dd6111656d25ed4c0",
+    "archived_sha256": "8e71b4b43037f783a03aaff31b09c3baffa3c500caab235dd6111656d25ed4c0",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "hijack/Documentation/DiGiCo S OSC Commandset_channelNumbers.csv",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/Documentation/DiGiCo%20S%20OSC%20Commandset_channelNumbers.csv",
+    "upstream_sha256": "5e5bb83f284f9ef9a1b39cd4680b8ff33de2a620a28da2214512d8b11ef1462a",
+    "archived_sha256": "5e5bb83f284f9ef9a1b39cd4680b8ff33de2a620a28da2214512d8b11ef1462a",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "hijack/Documentation/OSC_FIELD_NOTES.md",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/Documentation/OSC_FIELD_NOTES.md",
+    "upstream_sha256": "8347270e8ed5b5aacc6d2b32650a081405a11fa52cfc50d24db4800f61264c6a",
+    "archived_sha256": "23bfa961ce1ba29ceaa74b06d22f0b951c0b9fd564b56a720332fc867a6574a3",
+    "treatment": "S21 findings 9, 10 and 12 through 17"
+  },
+  {
+    "file": "hijack/Documentation/iPad_commands.png",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/Documentation/iPad_commands.png",
+    "upstream_sha256": "9d8b60eb5e6f124209d95b0e8d804342616acfb33fb7487d6d45b7eb5f864a76",
+    "archived_sha256": "9d8b60eb5e6f124209d95b0e8d804342616acfb33fb7487d6d45b7eb5f864a76",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "hijack/Documentation/GP_OSC_help.jpeg",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/Documentation/GP_OSC_help.jpeg",
+    "upstream_sha256": "9e6948ec8d0fd8af111928fd0a7f662fe98aa228d7515ce17bf0dae20cf2e377",
+    "archived_sha256": "9e6948ec8d0fd8af111928fd0a7f662fe98aa228d7515ce17bf0dae20cf2e377",
+    "treatment": "verbatim"
+  },
+  {
+    "file": "hijack/src/model/parameter.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/model/parameter.rs",
+    "upstream_sha256": "d9d6adaa0b59c6d65b491390da59cdcf2f38c4b27650e821353ff3fdfd008566",
+    "archived_sha256": "65c61596cf49e93409603be1fd93a55fe30dbda5495e6fcbc54ccd6b2644c9cd",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/model/channel.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/model/channel.rs",
+    "upstream_sha256": "ca27695ecc9b104958bd385578434ba1734b2c5723d489ef5ae5f74a19caad27",
+    "archived_sha256": "263e8b612da86d7a808bb7e94d247a8d33e104aacc0435bf2c65681c01a03c6a",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/model/family.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/model/family.rs",
+    "upstream_sha256": "17796560e45e0216d657078cfbbe7a0df4504e42f8efafe6f13dabbfe419e951",
+    "archived_sha256": "9d2de2f62b45759f144ab6e4c27d87e150eae4b027991bfca5d008e41a5527ea",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/model/config.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/model/config.rs",
+    "upstream_sha256": "53f846852767dd8929003175a563860386732a0c718b4a6b99ff829c2f34ebcf",
+    "archived_sha256": "4b7649e7d5ec873952caaf633efdaeecc43bf5123432499ec8d6c4e54e0df830",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/encode.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/encode.rs",
+    "upstream_sha256": "85caa32bd329f3f9ae7587ba3f297ddc4dc89ed1599dd8ba1a29e8857acf1659",
+    "archived_sha256": "99b4d7af6bdab9a0259bf917cce5d4a6663ac7709af292c10e6bb965239fecf0",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/mod.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/mod.rs",
+    "upstream_sha256": "0eaaa02c322ab502441fd1d75790084d4e56c515ce8b01a1188586ca618a1322",
+    "archived_sha256": "211e44fcedf81d3c5611d8cccd951bb15a746dfa1e2c3d6adf1b16a07d9ef501",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/ui/net_interfaces.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/ui/net_interfaces.rs",
+    "upstream_sha256": "2f82880575103b9f03293c25dc18d34feb9f1b72c8ed2f04bcb8b353eccce3f3",
+    "archived_sha256": "2e12e7b74155940aeeb6b73c4e1a9d99e04419afccd9a5533852d3faaa055830",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/parse.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/parse.rs",
+    "upstream_sha256": "8bf8968fc0e95024101f0978ac097deea580528e6e5962e70c52d942cdce8619",
+    "archived_sha256": "5f2aa70a8d9652aca5932388641d629a1ea387ef40ed5d0c10312810bab849f5",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/ipad_parse.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/ipad_parse.rs",
+    "upstream_sha256": "09fb26910a50a0d8d372057cf55c19b974e2b162b51b577386a3e3527c62a6e3",
+    "archived_sha256": "48e376ca73d2e6e7f967bf7bf221119ec66b479c9be26b07e619666102bacb49",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/ipad_encode.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/ipad_encode.rs",
+    "upstream_sha256": "8ff1f481325d4049fd391947e779328785a285822452aed2cbf82ad8e8903ac5",
+    "archived_sha256": "b5afcae957ec3f81d917034b97f6ef1e8f875bfb7239fe9206bdde6a26229d3e",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/ipad_client.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/ipad_client.rs",
+    "upstream_sha256": "4a530874ab53e0bfa10772fdcac0dd689a56c5eda04fb358282ff1f6dafe6cc9",
+    "archived_sha256": "d9b01bb1c436690ba887cf58b7d8f6c341c16302561fab628dcebe814e41dc9d",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/osc/ipad_values.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/osc/ipad_values.rs",
+    "upstream_sha256": "199e449cd2d8be50a6c50c1a1facde8c43924c4a633c4477e026b310f07f9d37",
+    "archived_sha256": "6326cee5520a6ea7cbb7dbca27a683387d801220fc7c4d9d5d4fd86d64aaf0bb",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/console/ipad_handshake.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/console/ipad_handshake.rs",
+    "upstream_sha256": "9205bf4881693971eea2c2af1c7bdb994248943c15594b2384ca402ab559dc52",
+    "archived_sha256": "03efe302fa96acd2d13a1ce19554f56ec13ec2a7a6c069cef676ac63669c06e1",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/console/ipad_connection.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/console/ipad_connection.rs",
+    "upstream_sha256": "5bb994c0fc9f96793d7de429d8167a1f112d441cbadacba07bed84dda7aaa230",
+    "archived_sha256": "8838a9a10efb4776d8674ab203c4b3cd25225e8c3eb80d58d73f6ef08730d8f1",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/console/console_tx.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/console/console_tx.rs",
+    "upstream_sha256": "89dc1e7d815fb660c743b69cec4867ee66a17d14e2133fae1d7c02c8d942409b",
+    "archived_sha256": "a4fd326914d2b1f6708b65824ecb080256b7a5d567cd667ef531a3f79d7e9ec2",
+    "treatment": "excerpt before first top-level test section"
+  },
+  {
+    "file": "hijack/src/console/inbound.rs",
+    "original": "https://github.com/pob31/S21_HiJack/blob/ef48bc84e7713198ea3b4e520ca9a8bee3ee7d9e/src/console/inbound.rs",
+    "upstream_sha256": "527fe46f513ddd31ca0717160b416399f1e10b8d4f1e1c0ee6349ee9b35d455d",
+    "archived_sha256": "ea194e37e8f9ea6cbc5e67df96f694e6a14dd95945f1e036bec8de15a5b21951",
+    "treatment": "excerpt before first top-level test section"
+  }
+]

@@ -4406,7 +4406,7 @@
       "direction": "RX",
       "path": "/Layout/Layout/Banks",
       "args": "side, bank number, label, two unknown fields, repeated family and index or 0 for empty",
-      "detail": "Collect for another 5 s. Accept late config. Captured 10 banks with 10 positions each."
+      "detail": "Collect for another 5 s. Accept late config. Ten bank records. Preserve variable-length tails. Right bank 5 has nine trailing zeros in the transcript."
     },
     {
       "phase": "05 Clear",
