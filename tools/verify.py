@@ -24,7 +24,7 @@ for name, count in [('Templates',63), ('S21-trace',444), ('expanded_60_24',22667
         if name=='S21-trace':
             assert all(r['arguments_as_transcribed']=='S21 [serial omitted]' for r in rows if r['sender']=='S21' and r['path']=='/Console/Name')
 print('Data checks passed')
-chrome = os.getenv('CHROME') or shutil.which('chromium') or shutil.which('google-chrome') or '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+chrome = os.getenv('CHROME') or shutil.which('google-chrome') or shutil.which('chromium') or '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 if not P(chrome).is_file():
     print('Browser check skipped. Set CHROME to a Chrome or Chromium executable.')
     sys.exit(0)
@@ -51,4 +51,8 @@ with tempfile.TemporaryDirectory() as folder:
     """
     (tmp/'check.html').write_text(t.replace('</script></html>',test+'</script></html>'))
     res=subprocess.run([chrome,'--headless','--user-data-dir='+str((tmp/'profile').resolve()),'--dump-dom',(tmp/'check.html').resolve().as_uri()],capture_output=True,text=True)
-    title=res.stdout.split('<title>')[1].split('</title>')[0];print(title);assert title=='SUCCESS',res.stderr[-500:]
+    if res.returncode or '<title>' not in res.stdout:
+        raise RuntimeError(f'{chrome} failed to render (exit {res.returncode}): {res.stderr[-1200:]}')
+    title = res.stdout.split('<title>', 1)[1].split('</title>', 1)[0]
+    print(title)
+    assert title == 'SUCCESS', res.stderr[-500:]
