@@ -29,3 +29,12 @@ assert.deepEqual(source.indices.eq,[4,3,2,1])
 execFileSync('python3',['scripts/loopback.py'],{stdio:'inherit'})
 console.log('74 controls, 46 session anchors, all exports and executable guide snippets passed.')
 
+for (const file of fs.readdirSync('build',{recursive:true}).filter(f=>f.endsWith('index.html'))) {
+  const html=fs.readFileSync('build/'+file,'utf8')
+  for (const [,link] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+    assert(link.startsWith('/digico-s-osc/'),file+' points outside the project: '+link)
+    const path=decodeURIComponent(link.split(/[?#]/)[0]).slice('/digico-s-osc/'.length)
+    assert(fs.existsSync('build/'+path+(path.endsWith('/')?'index.html':'')),file+' missing '+link)
+  }
+}
+console.log('GitHub Pages paths verified.')
