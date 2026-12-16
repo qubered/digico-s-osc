@@ -1,0 +1,9 @@
+node_modules/
+build/
+.docusaurus/
+.cache/
+docs/routes/
+docs/session/
+static/files/
+src/data.json
+sidebars.json
